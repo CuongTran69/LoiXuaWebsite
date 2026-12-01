@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "datasetVersion": "2026.11.7",
-  "generatedAt": "2026-11-25T09:15:05Z",
-  "count": 949,
+  "datasetVersion": "2026.11.9",
+  "generatedAt": "2026-12-01T01:33:53Z",
+  "count": 1078,
   "sayings": [
     {
       "id": "97adb09a-d350-4906-a62b-d2769293cebc",
@@ -1089,64 +1089,6 @@
       "normalizedText": "ai oi cho nghi minh hen nuoc kia du duc long phen cung trong"
     },
     {
-      "id": "f3a248bb-5492-492d-849a-7f49892201a4",
-      "text": "Ai ơi chớ vội cười nhau\nCười người hôm trước hôm sau người cười\nAi ơi chớ vội cười nhau\nNhìn mình cho tỏ trước sau hãy cười",
-      "type": "ca-dao",
-      "poeticForm": "luc-bat",
-      "categories": [
-        "dao-ly",
-        "ung-xu"
-      ],
-      "keywords": [
-        "ai",
-        "ơi",
-        "chớ",
-        "vội",
-        "cười"
-      ],
-      "meaning": "Bài học đạo lý nhắc nhở không nên vội chê cười hoạn nạn hay khuyết điểm của người khác; trước khi phán xét ai hãy tự soi xét lại bản thân mình.",
-      "origin": null,
-      "example": null,
-      "glossary": null,
-      "isPopular": false,
-      "region": "toan-quoc",
-      "source": "Wikiquote tiếng Việt",
-      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_t%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
-      "license": "CC BY-SA 4.0",
-      "dailyEligible": true,
-      "variantGroupId": null,
-      "normalizedText": "ai oi cho voi cuoi nhau cuoi nguoi hom truoc hom sau nguoi cuoi ai oi cho voi cuoi nhau nhin minh cho to truoc sau hay cuoi"
-    },
-    {
-      "id": "e266b0e0-e305-47e1-a4ab-8e32a7367c78",
-      "text": "Ai ơi chẳng chóng thì chầy\nCó công mài sắt, có ngày nên kim",
-      "type": "ca-dao",
-      "poeticForm": "luc-bat",
-      "categories": [
-        "hoc-tap",
-        "dao-ly"
-      ],
-      "keywords": [
-        "ai",
-        "ơi",
-        "chẳng",
-        "chóng",
-        "thì"
-      ],
-      "meaning": "Sớm hay muộn, kiên trì bền bỉ thì việc khó đến đâu cũng thành, như mài sắt mãi cũng nên cây kim.",
-      "origin": null,
-      "example": null,
-      "glossary": null,
-      "isPopular": true,
-      "region": "toan-quoc",
-      "source": "Wikiquote tiếng Việt",
-      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_t%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
-      "license": "CC BY-SA 4.0",
-      "dailyEligible": true,
-      "variantGroupId": null,
-      "normalizedText": "ai oi chang chong thi chay co cong mai sat co ngay nen kim"
-    },
-    {
       "id": "44a6f8e9-aa0c-4c24-8fc2-14b59f991e58",
       "text": "Ai ơi đã quyết thì hành\nĐã đốn thì vác cả cành lẫn cây",
       "type": "ca-dao",
@@ -1376,35 +1318,6 @@
       "dailyEligible": true,
       "variantGroupId": null,
       "normalizedText": "ai ve ai o mac ai thiep nhu sau duom thap hoai nam canh"
-    },
-    {
-      "id": "d166fe48-4bbc-430b-aee4-68bd0d3f80b0",
-      "text": "Ai về Bình Định mà coi\nĐàn bà cũng biết múa roi, đi quyền",
-      "type": "ca-dao",
-      "poeticForm": "luc-bat",
-      "categories": [
-        "que-huong",
-        "lich-su-danh-nhan"
-      ],
-      "keywords": [
-        "ai",
-        "về",
-        "bình",
-        "định",
-        "mà"
-      ],
-      "meaning": "Ca ngợi truyền thống thượng võ của đất Bình Định, nơi đến phụ nữ cũng giỏi võ nghệ.",
-      "origin": null,
-      "example": null,
-      "glossary": null,
-      "isPopular": true,
-      "region": "trung-bo",
-      "source": "Wikiquote tiếng Việt",
-      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_t%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
-      "license": "CC BY-SA 4.0",
-      "dailyEligible": true,
-      "variantGroupId": null,
-      "normalizedText": "ai ve binh dinh ma coi dan ba cung biet mua roi di quyen"
     },
     {
       "id": "3187994f-59d6-483e-85ce-c642ea7c5e50",
@@ -1776,35 +1689,6 @@
       "dailyEligible": true,
       "variantGroupId": null,
       "normalizedText": "an dam nam de"
-    },
-    {
-      "id": "7a8cab8f-2dac-45c1-b482-0660c5458045",
-      "text": "Ăn đi giỗ trước, lội nước theo sau",
-      "type": "tuc-ngu",
-      "poeticForm": null,
-      "categories": [
-        "cham-biem",
-        "ung-xu"
-      ],
-      "keywords": [
-        "ăn",
-        "đi",
-        "giỗ",
-        "trước",
-        "lội"
-      ],
-      "meaning": "Chê kẻ ích kỷ, khôn lỏi: hưởng thụ thì tranh lên trước, việc khó nhọc, nguy hiểm thì lùi lại sau.",
-      "origin": null,
-      "example": null,
-      "glossary": null,
-      "isPopular": false,
-      "region": "toan-quoc",
-      "source": "Wikiquote tiếng Việt",
-      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_t%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
-      "license": "CC BY-SA 4.0",
-      "dailyEligible": true,
-      "variantGroupId": null,
-      "normalizedText": "an di gio truoc loi nuoc theo sau"
     },
     {
       "id": "434a938a-3fde-4fd3-9ce3-7c45c8926c43",
@@ -3447,34 +3331,6 @@
       "dailyEligible": true,
       "variantGroupId": null,
       "normalizedText": "ao mac sao qua khoi dau"
-    },
-    {
-      "id": "37ec6035-9fda-433f-a466-d556630ddc15",
-      "text": "Áo anh đứt chỉ đường tà\nVợ anh chưa có, mẹ già chưa khâu",
-      "type": "ca-dao",
-      "poeticForm": "luc-bat",
-      "categories": [
-        "tinh-yeu"
-      ],
-      "keywords": [
-        "áo",
-        "anh",
-        "đứt",
-        "chỉ",
-        "đường"
-      ],
-      "meaning": "Lời ướm hỏi tỏ tình kín đáo, mượn cớ chiếc áo rách sứt chỉ để dò ý và ngỏ lời mong được người thương se duyên gắn kết.",
-      "origin": null,
-      "example": null,
-      "glossary": null,
-      "isPopular": false,
-      "region": "toan-quoc",
-      "source": "Wikiquote tiếng Việt",
-      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_t%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
-      "license": "CC BY-SA 4.0",
-      "dailyEligible": true,
-      "variantGroupId": null,
-      "normalizedText": "ao anh dut chi duong ta vo anh chua co me gia chua khau"
     },
     {
       "id": "fd2bfd50-f615-400b-b39b-4890e148718e",
@@ -8477,35 +8333,6 @@
       "normalizedText": "con khong cha nhu nha khong noc con khong me con khoc toi ngay"
     },
     {
-      "id": "fb849cbb-be1d-4793-a700-3b880ac23697",
-      "text": "Con không chê cha mẹ khó\nChó không chê chủ nhà nghèo",
-      "type": "ca-dao",
-      "poeticForm": "tu-do",
-      "categories": [
-        "gia-dinh",
-        "dao-ly"
-      ],
-      "keywords": [
-        "con",
-        "không",
-        "chê",
-        "cha",
-        "mẹ"
-      ],
-      "meaning": "Đạo làm con phải luôn giữ trọn hiếu nghĩa, không bao giờ được vì gia cảnh bần hàn mà phụ bạc, coi thường đấng sinh thành; loài vật còn có nghĩa trung thành, con người càng phải vẹn tròn đạo lý.",
-      "origin": null,
-      "example": null,
-      "glossary": null,
-      "isPopular": true,
-      "region": "toan-quoc",
-      "source": "Wikiquote tiếng Việt",
-      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_t%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
-      "license": "CC BY-SA 4.0",
-      "dailyEligible": true,
-      "variantGroupId": null,
-      "normalizedText": "con khong che cha me kho cho khong che chu nha ngheo"
-    },
-    {
       "id": "b2a03c41-4083-468a-b191-43ae099722a6",
       "text": "Con kiến mày ở trong nhà\nTao đóng cửa lại mày ra đường nào?",
       "type": "ca-dao",
@@ -8791,35 +8618,6 @@
       "dailyEligible": true,
       "variantGroupId": null,
       "normalizedText": "con oi nho lay cau nay cuop dem la giac cuop ngay la quan"
-    },
-    {
-      "id": "941e32b3-1468-4305-a546-e8c4f1ca0611",
-      "text": "Con sâu làm rầu nồi canh\nMột người làm xấu, nhơ danh cả nhà",
-      "type": "ca-dao",
-      "poeticForm": "luc-bat",
-      "categories": [
-        "triet-ly-cuoc-song",
-        "ung-xu"
-      ],
-      "keywords": [
-        "con",
-        "sâu",
-        "làm",
-        "rầu",
-        "nồi"
-      ],
-      "meaning": "Một người làm điều xấu thì làm mang tiếng xấu cho cả gia đình, dòng họ.",
-      "origin": null,
-      "example": null,
-      "glossary": null,
-      "isPopular": false,
-      "region": "toan-quoc",
-      "source": "Wikiquote tiếng Việt",
-      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_t%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
-      "license": "CC BY-SA 4.0",
-      "dailyEligible": true,
-      "variantGroupId": null,
-      "normalizedText": "con sau lam rau noi canh mot nguoi lam xau nho danh ca nha"
     },
     {
       "id": "4a70cb1a-f3d1-4f4d-bbcd-0d6977dbfef0",
@@ -9512,12 +9310,12 @@
     },
     {
       "id": "94693a61-8d22-4bc9-86fb-f324cb591fea",
-      "text": "Cõng rắn cắn gà nhà\nRước voi dày mả tổ",
-      "type": "ca-dao",
-      "poeticForm": "tu-do",
+      "text": "Cõng rắn cắn gà nhà",
+      "type": "thanh-ngu",
+      "poeticForm": null,
       "categories": [
-        "dao-ly",
-        "cham-biem"
+        "lich-su-danh-nhan",
+        "dao-ly"
       ],
       "keywords": [
         "cõng",
@@ -9526,18 +9324,18 @@
         "gà",
         "nhà"
       ],
-      "meaning": "Nghiêm khắc lên án hành vi phản trắc, cõng giặc về làm hại đồng bào hoặc rước kẻ xấu về tàn phá gia đình, dòng họ; tội lỗi muôn đời bị người đời phỉ nhổ.",
+      "meaning": "Nghiêm khắc lên án hành vi phản trắc, vì tư lợi mà cấu kết với kẻ thù ngoại bang về làm hại đất nước, đồng bào.",
       "origin": null,
       "example": null,
       "glossary": null,
       "isPopular": true,
       "region": "toan-quoc",
-      "source": "Wikiquote tiếng Việt",
-      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_t%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
       "license": "CC BY-SA 4.0",
       "dailyEligible": true,
       "variantGroupId": null,
-      "normalizedText": "cong ran can ga nha ruoc voi day ma to"
+      "normalizedText": "cong ran can ga nha"
     },
     {
       "id": "be39f87a-6a7f-4557-9581-fee567301342",
@@ -9972,35 +9770,6 @@
       "dailyEligible": true,
       "variantGroupId": null,
       "normalizedText": "cua minh minh giu bo bo cua nguoi thi tha cho bo an no"
-    },
-    {
-      "id": "1c47b75c-ac35-4caa-9074-89c6b4e7d245",
-      "text": "Của một đồng, công một lượng\nCông thì thưởng, tội thì trừng\nĐặng không mừng, mất không lo\nĂn chưa no, lo chưa tới\nĂn cơm mới, nói chuyện cũ\nCha mẹ cú, đẻ con tiên\nCha mẹ hiền, sinh con thảo",
-      "type": "ca-dao",
-      "poeticForm": "tu-do",
-      "categories": [
-        "triet-ly-cuoc-song",
-        "dao-ly"
-      ],
-      "keywords": [
-        "của",
-        "một",
-        "đồng",
-        "công",
-        "lượng"
-      ],
-      "meaning": "Tập hợp những đúc kết triết lý sống quý báu: khuyên con người ăn ở có đức, biết lo xa, thưởng phạt phân minh và giữ lòng hiếu thảo.",
-      "origin": null,
-      "example": null,
-      "glossary": null,
-      "isPopular": false,
-      "region": "toan-quoc",
-      "source": "Wikiquote tiếng Việt",
-      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_t%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
-      "license": "CC BY-SA 4.0",
-      "dailyEligible": true,
-      "variantGroupId": null,
-      "normalizedText": "cua mot dong cong mot luong cong thi thuong toi thi trung dang khong mung mat khong lo an chua no lo chua toi an com moi noi chuyen cu cha me cu de con tien cha me hien sinh con thao"
     },
     {
       "id": "24c7cae0-823a-46a2-a34a-610fe194bd82",
@@ -10456,35 +10225,6 @@
       "dailyEligible": true,
       "variantGroupId": null,
       "normalizedText": "du ai cho bac cho vang chang bang trong thay mat chang hom nay"
-    },
-    {
-      "id": "5cd67440-146d-44f3-b97c-20b6176c1acb",
-      "text": "Dù ai nói ngã nói nghiêng\nThì ta cũng vững như kiềng ba chân",
-      "type": "ca-dao",
-      "poeticForm": "luc-bat",
-      "categories": [
-        "dao-ly",
-        "triet-ly-cuoc-song"
-      ],
-      "keywords": [
-        "dù",
-        "ai",
-        "nói",
-        "ngã",
-        "nghiêng"
-      ],
-      "meaning": "Khẳng định ý chí kiên định, vững vàng, không bị dao động trước lời nói của người khác.",
-      "origin": null,
-      "example": null,
-      "glossary": null,
-      "isPopular": true,
-      "region": "toan-quoc",
-      "source": "Wikiquote tiếng Việt",
-      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_t%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
-      "license": "CC BY-SA 4.0",
-      "dailyEligible": true,
-      "variantGroupId": null,
-      "normalizedText": "du ai noi nga noi nghieng thi ta cung vung nhu kieng ba chan"
     },
     {
       "id": "2391e16d-20f7-495e-9dd8-9972d0226450",
@@ -13085,35 +12825,6 @@
       "normalizedText": "giac tay danh toi can gio bau dung thuong nho doi cho uong cong"
     },
     {
-      "id": "d2f1c701-b222-4851-86fd-f84d1a1e5189",
-      "text": "Giặc đến nhà, đàn bà phải đánh",
-      "type": "tuc-ngu",
-      "poeticForm": null,
-      "categories": [
-        "lich-su-danh-nhan",
-        "dao-ly"
-      ],
-      "keywords": [
-        "giặc",
-        "đến",
-        "nhà",
-        "đàn",
-        "bà"
-      ],
-      "meaning": "Khẳng định truyền thống yêu nước nồng nàn và tinh thần bất khuất chống ngoại xâm của nhân dân ta, khi lâm nguy đến cả phụ nữ cũng sẵn sàng xông pha trận mạc để bảo vệ quê hương.",
-      "origin": null,
-      "example": null,
-      "glossary": null,
-      "isPopular": true,
-      "region": "toan-quoc",
-      "source": "Wikiquote tiếng Việt",
-      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_t%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
-      "license": "CC BY-SA 4.0",
-      "dailyEligible": true,
-      "variantGroupId": null,
-      "normalizedText": "giac den nha dan ba phai danh"
-    },
-    {
       "id": "067e7efb-7673-4cf2-bf65-8ec43f531294",
       "text": "Giấy hồng đơn bán mấy\nCho anh mua lấy một tờ\nViết thơ quốc ngữ\nDán trên trái bưởi\nThả xuống giang hà\nBớ cô gánh nước bên bờ\nXuống sông vớt bưởi để mà xem thơ",
       "type": "ca-dao",
@@ -14978,7 +14689,7 @@
     },
     {
       "id": "69d61a09-cfd2-49dd-9f94-b8824a06d43f",
-      "text": "Hôm qua tát nước đầu đình\nBỏ quên chiếc áo trên cành hoa sen\nEm lượm thì cho anh xin\nHay là em để làm tin trong nhà\nÁo anh sứt chỉ đường tà\nVợ anh chưa có, Mẹ già chưa khâu\nÁo anh sứt chỉ đã lâu\nMai mượn cô ấy sang khâu cho dùm\nKhâu rồi anh sẽ trả công\nMai mốt lấy chồng anh sẽ giúp cho\nGiúp em một thúng xôi vò\nMột con lợn béo, một vò rượu tăm\nGiúp em đôi chiếu em nằm\nĐôi chăn em đắp, đôi tằm em đeo\nGiúp em quan tám tiền treo\nQuan năm tiền cưới lại đèo buồng cau",
+      "text": "Hôm qua tát nước đầu đình\nBỏ quên chiếc áo trên cành hoa sen\nEm lượm thì cho anh xin\nHay là em để làm tin trong nhà\nÁo anh sứt chỉ đường tà\nVợ anh chưa có, mẹ già chưa khâu\nÁo anh sứt chỉ đã lâu\nMai mượn cô ấy sang khâu cho dùm\nKhâu rồi anh sẽ trả công\nMai mốt lấy chồng anh sẽ giúp cho\nGiúp em một thúng xôi vò\nMột con lợn béo, một vò rượu tăm\nGiúp em đôi chiếu em nằm\nĐôi chăn em đắp, đôi tằm em đeo\nGiúp em quan tám tiền treo\nQuan năm tiền cưới lại đèo buồng cau",
       "type": "ca-dao",
       "poeticForm": "tu-do",
       "categories": [
@@ -16215,35 +15926,6 @@
       "normalizedText": "trai ba muoi tuoi con xoan gai ba muoi tuoi da toan ve chieu"
     },
     {
-      "id": "a1c5a431-0bd6-4232-ba5a-92ef97320e80",
-      "text": "Tốt gỗ hơn tốt nước sơn",
-      "type": "tuc-ngu",
-      "poeticForm": null,
-      "categories": [
-        "dao-ly",
-        "triet-ly-cuoc-song"
-      ],
-      "keywords": [
-        "tốt",
-        "gỗ",
-        "hơn",
-        "nước",
-        "sơn"
-      ],
-      "meaning": "Phẩm chất bên trong quan trọng hơn vẻ đẹp bề ngoài.",
-      "origin": null,
-      "example": null,
-      "glossary": null,
-      "isPopular": true,
-      "region": "toan-quoc",
-      "source": "Wikiquote tiếng Việt",
-      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_t%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
-      "license": "CC BY-SA 4.0",
-      "dailyEligible": true,
-      "variantGroupId": null,
-      "normalizedText": "tot go hon tot nuoc son"
-    },
-    {
       "id": "86fed61c-6df4-410d-805f-272186a92e8d",
       "text": "Trong đầm gì đẹp bằng sen\nLá xanh bông trắng lại chen nhụy vàng\nNhụy vàng, bông trắng, lá xanh\nGần bùn mà chẳng hôi tanh mùi bùn",
       "type": "ca-dao",
@@ -16334,7 +16016,7 @@
       "id": "ec2be0cd-d4c9-4927-9b5f-91dd6992c6fd",
       "text": "Thương thì quả ấu cũng tròn\nKhông thương thì quả bồ hòn cũng méo",
       "type": "ca-dao",
-      "poeticForm": "tu-do",
+      "poeticForm": "luc-bat",
       "categories": [
         "triet-ly-cuoc-song",
         "ung-xu"
@@ -17723,35 +17405,6 @@
       "normalizedText": "kinh tren nhuong duoi"
     },
     {
-      "id": "e895827a-5642-4539-b5e4-1b5f346443cd",
-      "text": "Khi yêu trái ấu cũng tròn, ghét nhau bồ hòn cũng méo",
-      "type": "tuc-ngu",
-      "poeticForm": null,
-      "categories": [
-        "triet-ly-cuoc-song",
-        "tinh-yeu"
-      ],
-      "keywords": [
-        "khi",
-        "yêu",
-        "trái",
-        "ấu",
-        "cũng"
-      ],
-      "meaning": "Khi yêu thì cái gì cũng thấy đẹp, khi ghét thì cái gì cũng thấy xấu; tình cảm chi phối cách nhìn nhận.",
-      "origin": null,
-      "example": null,
-      "glossary": null,
-      "isPopular": true,
-      "region": "toan-quoc",
-      "source": "Wikiquote tiếng Việt",
-      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_t%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
-      "license": "CC BY-SA 4.0",
-      "dailyEligible": true,
-      "variantGroupId": null,
-      "normalizedText": "khi yeu trai au cung tron ghet nhau bo hon cung meo"
-    },
-    {
       "id": "323eb2fd-6ffe-4012-b855-8fb45b4f6c5e",
       "text": "Không có lửa làm sao có khói",
       "type": "tuc-ngu",
@@ -18234,34 +17887,6 @@
       "dailyEligible": true,
       "variantGroupId": null,
       "normalizedText": "thuyen doi nao ben co doi khang khang quan tu mot loi nhat ngon"
-    },
-    {
-      "id": "80e186d7-f528-44dc-9483-69532109b2be",
-      "text": "Lá rụng về cội",
-      "type": "thanh-ngu",
-      "poeticForm": null,
-      "categories": [
-        "dao-ly",
-        "que-huong"
-      ],
-      "keywords": [
-        "lá",
-        "rụng",
-        "về",
-        "cội"
-      ],
-      "meaning": "Đạo lý truyền thống nhắc nhở con người dù đi đâu về đâu, cuối cùng cũng luôn hướng về cội nguồn, tổ tiên và quê cha đất tổ với tấm lòng biết ơn sâu sắc.",
-      "origin": null,
-      "example": null,
-      "glossary": null,
-      "isPopular": true,
-      "region": "toan-quoc",
-      "source": "Wikiquote tiếng Việt",
-      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_t%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
-      "license": "CC BY-SA 4.0",
-      "dailyEligible": true,
-      "variantGroupId": null,
-      "normalizedText": "la rung ve coi"
     },
     {
       "id": "2325ed7f-1e1b-44f2-b52a-aa4115186454",
@@ -21753,92 +21378,6 @@
       "normalizedText": "song truong giang song sau dap song truoc"
     },
     {
-      "id": "f4414ab4-fd9c-4a7a-8d8a-a4c54b4dfb7a",
-      "text": "Sai một li đi một dặm",
-      "type": "tuc-ngu",
-      "poeticForm": null,
-      "categories": [
-        "triet-ly-cuoc-song",
-        "hoc-tap"
-      ],
-      "keywords": [
-        "sai",
-        "một",
-        "li",
-        "đi",
-        "dặm"
-      ],
-      "meaning": "Chỉ một sai sót nhỏ lúc đầu cũng có thể dẫn đến hậu quả rất lớn.",
-      "origin": null,
-      "example": null,
-      "glossary": null,
-      "isPopular": true,
-      "region": "toan-quoc",
-      "source": "Wikiquote tiếng Việt",
-      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_t%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
-      "license": "CC BY-SA 4.0",
-      "dailyEligible": true,
-      "variantGroupId": null,
-      "normalizedText": "sai mot li di mot dam"
-    },
-    {
-      "id": "b12e1521-f54d-433c-b44f-e193013c1879",
-      "text": "Sự thật mất lòng",
-      "type": "thanh-ngu",
-      "poeticForm": null,
-      "categories": [
-        "ung-xu",
-        "triet-ly-cuoc-song"
-      ],
-      "keywords": [
-        "sự",
-        "thật",
-        "mất",
-        "lòng"
-      ],
-      "meaning": "Nói thật thường khiến người nghe phật lòng.",
-      "origin": null,
-      "example": null,
-      "glossary": null,
-      "isPopular": true,
-      "region": "toan-quoc",
-      "source": "Wikiquote tiếng Việt",
-      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_t%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
-      "license": "CC BY-SA 4.0",
-      "dailyEligible": true,
-      "variantGroupId": null,
-      "normalizedText": "su that mat long"
-    },
-    {
-      "id": "ed5a825b-321c-4efb-af23-ee81e91bb175",
-      "text": "Sông sâu sóng cả chớ ngã tay chèo",
-      "type": "tuc-ngu",
-      "poeticForm": null,
-      "categories": [
-        "triet-ly-cuoc-song",
-        "hoc-tap"
-      ],
-      "keywords": [
-        "sông",
-        "sâu",
-        "sóng",
-        "cả",
-        "chớ"
-      ],
-      "meaning": "Dù gặp khó khăn, thử thách lớn cũng không được nản lòng, buông xuôi.",
-      "origin": null,
-      "example": null,
-      "glossary": null,
-      "isPopular": true,
-      "region": "toan-quoc",
-      "source": "Wikiquote tiếng Việt",
-      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_t%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
-      "license": "CC BY-SA 4.0",
-      "dailyEligible": true,
-      "variantGroupId": null,
-      "normalizedText": "song sau song ca cho nga tay cheo"
-    },
-    {
       "id": "8175f5cd-a85c-45c7-b463-f8593a0d0649",
       "text": "Sông cạn đá mòn",
       "type": "thanh-ngu",
@@ -22378,7 +21917,7 @@
     },
     {
       "id": "26d5055d-fd71-4cdf-ac5e-fe36b6e2bb4b",
-      "text": "Tham giàu phụ khó. tham sang phụ phần",
+      "text": "Tham giàu phụ khó, tham sang phụ bần",
       "type": "tuc-ngu",
       "poeticForm": null,
       "categories": [
@@ -22390,7 +21929,7 @@
         "giàu",
         "phụ",
         "khó",
-        "sang"
+        "bần"
       ],
       "meaning": "Chê kẻ phụ bạc, vì tham giàu sang mà bỏ rơi người cùng mình chịu khổ.",
       "origin": null,
@@ -22403,7 +21942,7 @@
       "license": "CC BY-SA 4.0",
       "dailyEligible": true,
       "variantGroupId": null,
-      "normalizedText": "tham giau phu kho tham sang phu phan"
+      "normalizedText": "tham giau phu kho tham sang phu ban"
     },
     {
       "id": "b674f0b2-df76-4bfa-bf90-5e71df518194",
@@ -22941,35 +22480,6 @@
       "dailyEligible": true,
       "variantGroupId": null,
       "normalizedText": "tram nghe khong bang mot thay"
-    },
-    {
-      "id": "720f996e-a4b0-40e7-bac1-42ad878e2f2c",
-      "text": "Trăm năm bia đá cũng mòn\nNghìn năm bia miệng vẫn còn trơ trơ",
-      "type": "ca-dao",
-      "poeticForm": "luc-bat",
-      "categories": [
-        "triet-ly-cuoc-song",
-        "dao-ly"
-      ],
-      "keywords": [
-        "trăm",
-        "năm",
-        "bia",
-        "đá",
-        "cũng"
-      ],
-      "meaning": "Lời răn giữ gìn nhân cách và thanh danh: bia đá tạc công dù bền vững đến đâu cũng sẽ mòn theo năm tháng, duy chỉ có tiếng thơm bia miệng của người đời phán xét là lưu truyền mãi mãi ngàn năm.",
-      "origin": null,
-      "example": null,
-      "glossary": null,
-      "isPopular": true,
-      "region": "toan-quoc",
-      "source": "Wikiquote tiếng Việt",
-      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_t%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
-      "license": "CC BY-SA 4.0",
-      "dailyEligible": true,
-      "variantGroupId": null,
-      "normalizedText": "tram nam bia da cung mon nghin nam bia mieng van con tro tro"
     },
     {
       "id": "545dee25-1074-4ac5-918c-71af2047bcc1",
@@ -25246,38 +24756,6 @@
       "normalizedText": "com cha ao me chu thay nghi sao cho bo nhung ngay uoc ao"
     },
     {
-      "id": "793d9204-bd94-589f-bae7-294295869ae3",
-      "text": "Con người có cố có ông\nNhư cây có cội, như sông có nguồn",
-      "type": "ca-dao",
-      "poeticForm": "luc-bat",
-      "categories": [
-        "gia-dinh",
-        "dao-ly"
-      ],
-      "keywords": [
-        "con",
-        "người",
-        "cố",
-        "ông",
-        "cây",
-        "cội",
-        "sông",
-        "nguồn"
-      ],
-      "meaning": "Lời răn dạy đạo lý cội nguồn, nhắc nhở phận làm con cháu phải luôn ghi nhớ tổ tiên, ông bà, cội rễ thiêng liêng của mình.",
-      "origin": null,
-      "example": null,
-      "glossary": null,
-      "isPopular": true,
-      "region": "toan-quoc",
-      "source": "Ca dao tục ngữ Việt Nam",
-      "sourceURL": null,
-      "license": "Public Domain",
-      "dailyEligible": true,
-      "variantGroupId": null,
-      "normalizedText": "con nguoi co co co ong nhu cay co coi nhu song co nguon"
-    },
-    {
       "id": "018f18d7-59c6-5647-8ce5-e0f8dff44b91",
       "text": "Đường vô xứ Nghệ quanh quanh\nNon xanh nước biếc như tranh họa đồ",
       "type": "ca-dao",
@@ -25617,21 +25095,22 @@
     },
     {
       "id": "a1b089b7-df73-5e83-bd5b-0fb1cd4f6a79",
-      "text": "Thân em như chẽn lúa đòng đòng\nPhất phơ dưới ngọn nắng hồng ban mai",
+      "text": "Đứng bên ni đồng, ngó bên tê đồng, mênh mông bát ngát,\nĐứng bên tê đồng, ngó bên ni đồng, cũng bát ngát mênh mông\nThân em như chẽn lúa đòng đòng,\nPhất phơ dưới ngọn nắng hồng ban mai",
       "type": "ca-dao",
-      "poeticForm": "luc-bat",
+      "poeticForm": "tu-do",
       "categories": [
-        "triet-ly-cuoc-song",
-        "tinh-yeu"
+        "que-huong",
+        "tinh-yeu",
+        "triet-ly-cuoc-song"
       ],
       "keywords": [
-        "thân em",
+        "đứng",
+        "bên ni",
+        "bát ngát",
         "chẽn lúa",
-        "đòng đòng",
-        "nắng hồng",
-        "ban mai"
+        "đòng đòng"
       ],
-      "meaning": "Ngợi ca vẻ đẹp tràn đầy sức sống, trẻ trung, trong trẻo và duyên dáng của người con gái tuổi thanh xuân giữa thiên nhiên đất trời quê hương.",
+      "meaning": "Ca ngợi vẻ đẹp bao la trù phú của đồng quê và sức sống thanh xuân trong trẻo, duyên dáng của người thiếu nữ giữa thiên nhiên đất trời.",
       "origin": null,
       "example": null,
       "glossary": [
@@ -25647,7 +25126,7 @@
       "license": "Public Domain",
       "dailyEligible": true,
       "variantGroupId": null,
-      "normalizedText": "than em nhu chen lua dong dong phat pho duoi ngon nang hong ban mai"
+      "normalizedText": "dung ben ni dong ngo ben te dong menh mong bat ngat dung ben te dong ngo ben ni dong cung bat ngat menh mong than em nhu chen lua dong dong phat pho duoi ngon nang hong ban mai"
     },
     {
       "id": "664833f1-bf28-5b06-bce4-d17d4225d8c7",
@@ -25751,33 +25230,6 @@
       "dailyEligible": true,
       "variantGroupId": null,
       "normalizedText": "than em nhu cu au gai ruot trong thi trang vo ngoai thi den ai oi nem thu ma xem nem roi moi biet rang em ngot bui"
-    },
-    {
-      "id": "e8e05b1b-de9f-50c8-8986-4327c5bbf5a1",
-      "text": "Yêu nhau tam tứ núi cũng trèo\nNgũ lục sông cũng lội, thất bát đèo cũng qua",
-      "type": "ca-dao",
-      "poeticForm": "luc-bat",
-      "categories": [
-        "tinh-yeu"
-      ],
-      "keywords": [
-        "yêu nhau",
-        "tam tứ núi",
-        "ngũ lục sông",
-        "thất bát đèo"
-      ],
-      "meaning": "Biểu đạt tình yêu son sắt, mãnh liệt và quyết tâm vượt qua mọi khoảng cách, trở ngại và thử thách khắc nghiệt của không gian để đến với nhau.",
-      "origin": null,
-      "example": null,
-      "glossary": null,
-      "isPopular": true,
-      "region": "toan-quoc",
-      "source": "Ca dao tục ngữ Việt Nam",
-      "sourceURL": null,
-      "license": "Public Domain",
-      "dailyEligible": true,
-      "variantGroupId": null,
-      "normalizedText": "yeu nhau tam tu nui cung treo ngu luc song cung loi that bat deo cung qua"
     },
     {
       "id": "aeb4643b-935e-5b94-8553-e6c8e0125753",
@@ -25963,32 +25415,6 @@
       "dailyEligible": true,
       "variantGroupId": null,
       "normalizedText": "loi chao cao hon mam co"
-    },
-    {
-      "id": "a1c1c454-e09f-5e0b-b79e-5ea34a51fc31",
-      "text": "Măng non dễ uốn",
-      "type": "tuc-ngu",
-      "poeticForm": null,
-      "categories": [
-        "hoc-tap",
-        "ung-xu"
-      ],
-      "keywords": [
-        "măng non",
-        "dễ uốn"
-      ],
-      "meaning": "Việc dạy dỗ và rèn luyện nhân cách cho con người cần bắt đầu từ khi còn nhỏ tuổi, khi tâm tính còn trong sáng và dễ tiếp thu điều tốt.",
-      "origin": null,
-      "example": null,
-      "glossary": null,
-      "isPopular": true,
-      "region": "toan-quoc",
-      "source": "Ca dao tục ngữ Việt Nam",
-      "sourceURL": null,
-      "license": "Public Domain",
-      "dailyEligible": true,
-      "variantGroupId": null,
-      "normalizedText": "mang non de uon"
     },
     {
       "id": "51b8d0c2-28c8-58ba-8e51-b69eb0a2fb12",
@@ -26315,34 +25741,6 @@
       "normalizedText": "vang thi thu lua thu than chuong keu thu tieng nguoi ngoan thu loi"
     },
     {
-      "id": "b94ec637-a698-506b-b90c-3467e9d8c37d",
-      "text": "Ăn quả nhớ kẻ trồng cây,\nĂn khoai nhớ kẻ cho dây mà trồng",
-      "type": "ca-dao",
-      "poeticForm": "luc-bat",
-      "categories": [
-        "dao-ly"
-      ],
-      "keywords": [
-        "an",
-        "qua",
-        "nho",
-        "ke",
-        "trong"
-      ],
-      "meaning": "Nhắc nhở lòng biết ơn sâu sắc với những người đi trước, người đã gieo mầm vun đắp và giúp đỡ ta có được thành quả hôm nay.",
-      "origin": null,
-      "example": null,
-      "glossary": null,
-      "isPopular": true,
-      "region": "toan-quoc",
-      "source": "Kho tàng Ca dao người Việt",
-      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_Vi%E1%BB%87t_Nam",
-      "license": "CC BY-SA 4.0",
-      "dailyEligible": true,
-      "variantGroupId": null,
-      "normalizedText": "an qua nho ke trong cay an khoai nho ke cho day ma trong"
-    },
-    {
       "id": "6856ab3f-6fdd-5309-ac24-f5f02258c010",
       "text": "Công cha trọng lắm ai ơi,\nNghĩa mẹ bằng trời mang nặng đẻ đau",
       "type": "ca-dao",
@@ -26428,35 +25826,6 @@
       "dailyEligible": true,
       "variantGroupId": null,
       "normalizedText": "len non moi biet non cao nuoi con moi biet cong lao me thay"
-    },
-    {
-      "id": "ac64e98c-5bb6-59aa-b80d-5dbdaf2d04d1",
-      "text": "Thương nhau cau sáu bổ ba,\nGhét nhau cau sáu bổ ra làm mười",
-      "type": "ca-dao",
-      "poeticForm": "luc-bat",
-      "categories": [
-        "tinh-yeu",
-        "ung-xu"
-      ],
-      "keywords": [
-        "thuong",
-        "nhau",
-        "cau",
-        "sau",
-        "bo"
-      ],
-      "meaning": "Phản ánh tâm lý yêu ghét của con người: khi yêu thương thì bao dung, rộng rãi; khi đã ghét bỏ thì so đo, hẹp hòi từng chút một.",
-      "origin": null,
-      "example": null,
-      "glossary": null,
-      "isPopular": true,
-      "region": "toan-quoc",
-      "source": "Kho tàng Ca dao người Việt",
-      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_Vi%E1%BB%87t_Nam",
-      "license": "CC BY-SA 4.0",
-      "dailyEligible": true,
-      "variantGroupId": null,
-      "normalizedText": "thuong nhau cau sau bo ba ghet nhau cau sau bo ra lam muoi"
     },
     {
       "id": "6a9cf470-ed4f-506d-8f63-3243b6324549",
@@ -27350,6 +26719,4409 @@
       "dailyEligible": true,
       "variantGroupId": null,
       "normalizedText": "ha mieng cho sung"
+    },
+    {
+      "id": "884f990c-1d73-59b5-b5ea-93fccb4a97a1",
+      "text": "Ăn Bắc, mặc Kinh",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "am-thuc-phong-tuc",
+        "que-huong"
+      ],
+      "keywords": [
+        "ăn",
+        "bắc",
+        "mặc",
+        "kinh",
+        "nam"
+      ],
+      "meaning": "Ca ngợi tinh hoa văn hóa vùng miền xưa: ẩm thực xứ Bắc tinh tế, cầu kỳ; trang phục đất Kinh kỳ thanh nhã, lịch sự (biến thể hiện đại thường nói \"Ăn Bắc, mặc Nam\").",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "an bac mac kinh"
+    },
+    {
+      "id": "c46ad195-b392-596e-a627-1db36a2906af",
+      "text": "Ăn ở có đức, mặc sức mà ăn",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "dao-ly",
+        "triet-ly-cuoc-song"
+      ],
+      "keywords": [
+        "ăn",
+        "ở",
+        "có",
+        "đức",
+        "mặc"
+      ],
+      "meaning": "Khuyên con người sống hiền lành, nhân hậu, giữ trọn đạo lý; người tích phúc tích đức về lâu dài sẽ gặp may mắn, có cuộc sống bình an, no đủ.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "an o co duc mac suc ma an"
+    },
+    {
+      "id": "40a341ca-693a-5f0c-867d-209b8008f5b3",
+      "text": "Chết vinh còn hơn sống nhục",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "dao-ly",
+        "triet-ly-cuoc-song"
+      ],
+      "keywords": [
+        "chết",
+        "vinh",
+        "còn",
+        "hơn",
+        "sống"
+      ],
+      "meaning": "Đề cao lòng tự trọng, danh dự và khí tiết làm người: thà chấp nhận hy sinh để giữ gìn phẩm giá trong sạch còn hơn sống hèn hạ, chịu điều nhục nhã.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "chet vinh con hon song nhuc"
+    },
+    {
+      "id": "06261f48-93d9-50ef-9085-ea6fc04793fa",
+      "text": "Thóc đâu mà đãi gà rừng",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "triet-ly-cuoc-song",
+        "ung-xu"
+      ],
+      "keywords": [
+        "thóc",
+        "đâu",
+        "mà",
+        "đãi",
+        "gà"
+      ],
+      "meaning": "Ví von việc tốn công sức, tiền bạc hay lòng tốt vào chỗ vô ích, cho đối tượng xa lạ hoặc không mang lại kết quả gì (như đem thóc quý cho gà rừng ăn rồi nó bay mất).",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "thoc dau ma dai ga rung"
+    },
+    {
+      "id": "b0332db6-3ac7-559c-ab8f-a264d48b9cd8",
+      "text": "Tháng giêng rét đài, tháng hai rét lộc, tháng ba rét nàng Bân",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "thoi-tiet",
+        "kinh-nghiem-nong-nghiep"
+      ],
+      "keywords": [
+        "tháng",
+        "giêng",
+        "rét",
+        "đài",
+        "lộc",
+        "rét nàng bân"
+      ],
+      "meaning": "Đúc kết ba đợt rét đặc trưng của mùa xuân miền Bắc: rét kéo dài tháng giêng, rét làm cây nảy lộc tháng hai và đợt rét muộn tháng ba.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "bac-bo",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "thang gieng ret dai thang hai ret loc thang ba ret nang ban"
+    },
+    {
+      "id": "2ad8d41b-402e-5a40-813e-2aeec2bdaf71",
+      "text": "Gió heo may, chuồn chuồn bay thì bão",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "thoi-tiet"
+      ],
+      "keywords": [
+        "gió",
+        "heo",
+        "may",
+        "chuồn",
+        "bay",
+        "bão"
+      ],
+      "meaning": "Kinh nghiệm dự báo thời tiết khi vào thu có gió heo may thổi kèm từng đàn chuồn chuồn bay nhiều là dấu hiệu sắp có mưa bão.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "gio heo may chuon chuon bay thi bao"
+    },
+    {
+      "id": "fa86f4c7-fff7-5ee0-b3c0-d0172da06178",
+      "text": "Gió bấc hiu hiu, sếu kêu thì rét",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "thoi-tiet"
+      ],
+      "keywords": [
+        "gió",
+        "bấc",
+        "hiu",
+        "sếu",
+        "kêu",
+        "gió bấc"
+      ],
+      "meaning": "Quan sát dấu hiệu tự nhiên báo mùa đông về: khi gió bấc thổi lạnh và đàn sếu di cư kêu vang trời là sắp bước vào đợt rét đậm.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "bac-bo",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "gio bac hiu hiu seu keu thi ret"
+    },
+    {
+      "id": "8b9ef98e-181e-5d9c-9280-8511591fe38d",
+      "text": "Ếch kêu uôm uôm, ao chuôm đầy nước",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "thoi-tiet",
+        "kinh-nghiem-nong-nghiep"
+      ],
+      "keywords": [
+        "ếch",
+        "kêu",
+        "uôm",
+        "ao",
+        "chuôm"
+      ],
+      "meaning": "Kinh nghiệm nhìn tập tính loài vật đoán trời mưa to: tiếng ếch kêu râm ran báo hiệu sắp có mưa lớn làm đầy ao hồ ruộng đồng.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "ech keu uom uom ao chuom day nuoc"
+    },
+    {
+      "id": "f02bd3c0-4426-5c42-b44f-aa6cb72b0ca6",
+      "text": "Quạ tắm thì ráo, sáo tắm thì mưa",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "thoi-tiet"
+      ],
+      "keywords": [
+        "quạ",
+        "tắm",
+        "ráo",
+        "sáo",
+        "mưa",
+        "nắng mưa"
+      ],
+      "meaning": "Kinh nghiệm dân gian dự đoán nắng mưa dựa vào tập tính chim muông trước những thay đổi về độ ẩm và áp suất không khí.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "qua tam thi rao sao tam thi mua"
+    },
+    {
+      "id": "15dfc8be-60c8-51d8-b50c-5707055ca02a",
+      "text": "Mống đông, vồng tây, chẳng mưa dây cũng bão giật",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "thoi-tiet"
+      ],
+      "keywords": [
+        "mống",
+        "đông",
+        "vồng",
+        "tây",
+        "chẳng"
+      ],
+      "meaning": "Quan sát mống và cầu vồng trên bầu trời để lường trước mưa dầm kéo dài hoặc gió bão mạnh sắp ập đến.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "mong dong vong tay chang mua day cung bao giat"
+    },
+    {
+      "id": "0630364b-d0e2-58d3-a7ea-76b164337a20",
+      "text": "Cơn đằng đông vừa trông vừa chạy, cơn đằng nam vừa làm vừa chơi",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "thoi-tiet"
+      ],
+      "keywords": [
+        "cơn",
+        "đằng",
+        "đông",
+        "vừa",
+        "trông",
+        "cơn giông"
+      ],
+      "meaning": "Kinh nghiệm nhận biết hướng mây giông: mây kéo từ hướng đông thường gây mưa giông lớn rất nhanh, còn mây hướng nam ít đổ mưa đột ngột.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "con dang dong vua trong vua chay con dang nam vua lam vua choi"
+    },
+    {
+      "id": "e61b5de0-6e10-5529-871f-906a7fe8d7e6",
+      "text": "Gió đông là chồng lúa chiêm, gió bấc là duyên lúa mùa",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "thoi-tiet",
+        "kinh-nghiem-nong-nghiep"
+      ],
+      "keywords": [
+        "gió",
+        "đông",
+        "chồng",
+        "lúa",
+        "chiêm",
+        "lúa chiêm"
+      ],
+      "meaning": "Đúc kết sự tương hợp giữa hướng gió và hai vụ lúa chính ở miền Bắc: gió đông ấm ẩm nuôi lúa chiêm, gió bấc hanh dịu hợp kỳ lúa mùa.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "bac-bo",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "gio dong la chong lua chiem gio bac la duyen lua mua"
+    },
+    {
+      "id": "44c5eb0b-6467-5784-9b9a-0bd3ac7e89c4",
+      "text": "Trâu ơi ta bảo trâu này,\nTrâu ra ngoài ruộng trâu cày với ta\nCấy cày vốn nghiệp nông gia,\nTa đây trâu đấy, ai mà quản công",
+      "type": "ca-dao",
+      "poeticForm": "luc-bat",
+      "categories": [
+        "kinh-nghiem-nong-nghiep",
+        "lao-dong"
+      ],
+      "keywords": [
+        "trâu",
+        "ơi",
+        "bảo",
+        "ngoài",
+        "ruộng",
+        "con trâu"
+      ],
+      "meaning": "Khúc hát thân tình của nhà nông gửi gắm con trâu người bạn đồng hành trên đồng ruộng, thể hiện tình yêu lao động và nghề nông cần cù.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Ca dao người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "trau oi ta bao trau nay trau ra ngoai ruong trau cay voi ta cay cay von nghiep nong gia ta day trau day ai ma quan cong"
+    },
+    {
+      "id": "78956e67-1b67-565e-ae60-bde14050e9cf",
+      "text": "Lúa chiêm lấp ló đầu bờ,\nHễ nghe tiếng sấm phất cờ mà lên",
+      "type": "ca-dao",
+      "poeticForm": "luc-bat",
+      "categories": [
+        "kinh-nghiem-nong-nghiep",
+        "thoi-tiet"
+      ],
+      "keywords": [
+        "lúa",
+        "chiêm",
+        "lấp",
+        "ló",
+        "đầu",
+        "tiếng sấm"
+      ],
+      "meaning": "Miêu tả hiện tượng tự nhiên kỳ diệu trong nghề trồng lúa: mưa rào đầu mùa kèm sấm sét cung cấp đạm giúp lúa chiêm trổ bông xanh tốt nhanh chóng.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "bac-bo",
+      "source": "Kho tàng Ca dao người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "lua chiem lap lo dau bo he nghe tieng sam phat co ma len"
+    },
+    {
+      "id": "0613a8ee-5648-540f-abbc-ac4c5779abbd",
+      "text": "Gà đen chân trắng, mẹ mắng cũng mua,\nGà trắng chân chì, mua chi giống ấy",
+      "type": "ca-dao",
+      "poeticForm": "tu-do",
+      "categories": [
+        "kinh-nghiem-nong-nghiep"
+      ],
+      "keywords": [
+        "gà",
+        "đen",
+        "chân",
+        "trắng",
+        "mẹ",
+        "chọn giống"
+      ],
+      "meaning": "Kinh nghiệm chọn giống vật nuôi của người xưa: gà lông đen chân trắng thường khỏe mạnh, mau lớn, còn gà lông trắng chân chì dễ yếu bệnh.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Ca dao người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "ga den chan trang me mang cung mua ga trang chan chi mua chi giong ay"
+    },
+    {
+      "id": "d480f430-1879-505f-8f35-846fb411163f",
+      "text": "Nắng tốt dưa, mưa tốt lúa",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "kinh-nghiem-nong-nghiep",
+        "thoi-tiet"
+      ],
+      "keywords": [
+        "nắng",
+        "tốt",
+        "dưa",
+        "mưa",
+        "lúa"
+      ],
+      "meaning": "Kinh nghiệm nắm đặc tính sinh trưởng của cây trồng: dưa cần nhiều nắng để sai quả và ngọt, còn lúa cần đủ nước mưa để phát triển.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "nang tot dua mua tot lua"
+    },
+    {
+      "id": "603911f3-3e01-595d-99f8-1592e6b35744",
+      "text": "Khoai đất lạ, mạ đất quen",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "kinh-nghiem-nong-nghiep"
+      ],
+      "keywords": [
+        "khoai",
+        "đất",
+        "lạ",
+        "mạ",
+        "quen",
+        "luân canh"
+      ],
+      "meaning": "Kinh nghiệm luân canh trồng trọt: trồng khoai hợp đất mới cày xới giàu dinh dưỡng, còn gieo mạ cần thửa ruộng quen thuần thục nước phân.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "khoai dat la ma dat quen"
+    },
+    {
+      "id": "8d6882c4-0d23-51fd-a2c1-7455273df448",
+      "text": "Công cấy là công bỏ, công làm cỏ là công ăn",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "kinh-nghiem-nong-nghiep",
+        "lao-dong"
+      ],
+      "keywords": [
+        "công",
+        "cấy",
+        "bỏ",
+        "cỏ",
+        "ăn",
+        "chăm sóc"
+      ],
+      "meaning": "Nhắc nhở nhà nông và người làm việc không chỉ lo khâu khởi đầu mà phải kiên trì chăm sóc, làm cỏ, bảo vệ thành quả mới có ngày thu hoạch.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "cong cay la cong bo cong lam co la cong an"
+    },
+    {
+      "id": "283c1b45-3d4f-5952-a1ad-4c535e4af863",
+      "text": "Nhai kỹ no lâu, cày sâu tốt lúa",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "kinh-nghiem-nong-nghiep",
+        "am-thuc-phong-tuc"
+      ],
+      "keywords": [
+        "nhai",
+        "kỹ",
+        "no",
+        "lâu",
+        "cày",
+        "đồng áng"
+      ],
+      "meaning": "Hai kinh nghiệm thiết thực trong ăn uống và đồng áng: ăn chậm nhai kỹ giúp tiêu hóa tốt no lâu, cày đất sâu giúp rễ lúa bám chắc và hút màu tốt.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "nhai ky no lau cay sau tot lua"
+    },
+    {
+      "id": "531495c0-938f-58fa-8463-f40767c5d246",
+      "text": "Chuồng gà hướng đông, cái lông chẳng còn",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "kinh-nghiem-nong-nghiep"
+      ],
+      "keywords": [
+        "chuồng",
+        "gà",
+        "hướng",
+        "đông",
+        "lông",
+        "chăn nuôi"
+      ],
+      "meaning": "Kinh nghiệm làm chuồng trại tránh gió lùa hướng đông để bảo vệ đàn gà khỏi gió lạnh, bệnh tật và thất thoát.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "chuong ga huong dong cai long chang con"
+    },
+    {
+      "id": "4ffa5e04-52ae-5811-ae6d-d43559b61f91",
+      "text": "Dù ai đi ngược về xuôi,\nNhớ ngày Giỗ Tổ mùng mười tháng ba",
+      "type": "ca-dao",
+      "poeticForm": "luc-bat",
+      "categories": [
+        "lich-su-danh-nhan",
+        "que-huong",
+        "dao-ly"
+      ],
+      "keywords": [
+        "dù",
+        "ngược",
+        "xuôi",
+        "nhớ",
+        "ngày",
+        "giỗ tổ"
+      ],
+      "meaning": "Nhắc nhở muôn đời con cháu người Việt khắp mọi miền luôn hướng về cội nguồn dân tộc và ngày Giỗ Tổ Hùng Vương mùng 10 tháng 3 âm lịch.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Ca dao người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "du ai di nguoc ve xuoi nho ngay gio to mung muoi thang ba"
+    },
+    {
+      "id": "eef2b321-2437-5f48-9e5f-5ba4964b1292",
+      "text": "Tháng Tám giỗ Cha, tháng Ba giỗ Mẹ",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "lich-su-danh-nhan",
+        "am-thuc-phong-tuc"
+      ],
+      "keywords": [
+        "tháng",
+        "giỗ",
+        "cha",
+        "mẹ",
+        "hưng đạo",
+        "liễu hạnh"
+      ],
+      "meaning": "Ghi nhớ hai ngày lễ lớn trong tín ngưỡng dân gian: tháng Tám âm lịch giỗ Đức Thánh Trần Hưng Đạo (20/8) và tháng Ba giỗ Thánh Mẫu Liễu Hạnh (3/3).",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "bac-bo",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "thang tam gio cha thang ba gio me"
+    },
+    {
+      "id": "dbfd2089-d69a-5f01-9f32-16bb13d76157",
+      "text": "Thứ nhất kinh kỳ, thứ nhì Phố Hiến",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "lich-su-danh-nhan",
+        "que-huong"
+      ],
+      "keywords": [
+        "thứ",
+        "kinh",
+        "kỳ",
+        "nhì",
+        "phố",
+        "kinh kỳ"
+      ],
+      "meaning": "Ca ngợi sự sầm uất, phồn vinh bậc nhất của hai trung tâm thương mại xưa là Kinh đô Thăng Long và thương cảng Phố Hiến (Hưng Yên).",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "bac-bo",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "thu nhat kinh ky thu nhi pho hien"
+    },
+    {
+      "id": "065edeb7-06c7-5f07-aac2-8054f5571149",
+      "text": "Đất Quảng Nam chưa mưa đã thấm,\nRượu Hồng Đào chưa nhấm đã say",
+      "type": "ca-dao",
+      "poeticForm": "luc-bat",
+      "categories": [
+        "que-huong",
+        "lich-su-danh-nhan",
+        "am-thuc-phong-tuc"
+      ],
+      "keywords": [
+        "đất",
+        "quảng",
+        "nam",
+        "chưa",
+        "mưa",
+        "quảng nam"
+      ],
+      "meaning": "Ca ngợi vẻ đẹp vùng đất, đặc sản rượu Hồng Đào và tấm lòng hào sảng, nặng nghĩa ân tình của con người xứ Quảng.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "trung-bo",
+      "source": "Kho tàng Ca dao người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "dat quang nam chua mua da tham ruou hong dao chua nham da say"
+    },
+    {
+      "id": "fc343c7c-4e92-54d6-bcfe-5e5e2736d013",
+      "text": "Ngó lên Hòn Kẽm Đá Dừng,\nThương cha nhớ mẹ quá chừng bạn ơi",
+      "type": "ca-dao",
+      "poeticForm": "luc-bat",
+      "categories": [
+        "que-huong",
+        "gia-dinh"
+      ],
+      "keywords": [
+        "ngó",
+        "hòn",
+        "kẽm",
+        "đá",
+        "dừng",
+        "hòn kẽm"
+      ],
+      "meaning": "Nỗi nhớ cha mẹ và quê hương da diết của người đi xa khi ngước nhìn thắng cảnh Hòn Kẽm Đá Dừng bên dòng sông Thu Bồn.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "trung-bo",
+      "source": "Kho tàng Ca dao người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "ngo len hon kem da dung thuong cha nho me qua chung ban oi"
+    },
+    {
+      "id": "cd4e8160-38f8-5df6-a627-91b070a059b7",
+      "text": "Khánh Hòa là xứ trầm hương,\nNon cao biển rộng, người thương đi về",
+      "type": "ca-dao",
+      "poeticForm": "luc-bat",
+      "categories": [
+        "que-huong",
+        "tinh-yeu"
+      ],
+      "keywords": [
+        "khánh",
+        "hòa",
+        "xứ",
+        "trầm",
+        "hương",
+        "khánh hòa"
+      ],
+      "meaning": "Ngợi ca xứ Trầm Hương Khánh Hòa với núi non trùng điệp, biển cả bao la và con người hiền hòa giàu tình nghĩa.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "trung-bo",
+      "source": "Kho tàng Ca dao người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "khanh hoa la xu tram huong non cao bien rong nguoi thuong di ve"
+    },
+    {
+      "id": "4284835b-8496-58c1-a656-7aec8df24058",
+      "text": "Dung dăng dung dẻ\nDắt trẻ đi chơi\nĐến ngõ nhà trời\nLạy cậu lạy mợ\nCho chó về quê\nCho dê đi học\nCho cóc ở nhà\nCho gà bới bếp\nXì xà xì xụp\nNgồi thụp xuống đây",
+      "type": "ca-dao",
+      "poeticForm": "dong-dao",
+      "categories": [
+        "dong-dao-tuoi-tho"
+      ],
+      "keywords": [
+        "dung",
+        "dăng",
+        "dẻ",
+        "dắt",
+        "trẻ",
+        "đồng dao"
+      ],
+      "meaning": "Bài đồng dao nhịp nhàng gắn với trò chơi nắm tay nhau cùng đi và ngồi thụp xuống ở câu cuối, khơi gợi trí tưởng tượng hồn nhiên cho trẻ nhỏ.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Ca dao người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "dung dang dung de dat tre di choi den ngo nha troi lay cau lay mo cho cho ve que cho de di hoc cho coc o nha cho ga boi bep xi xa xi xup ngoi thup xuong day"
+    },
+    {
+      "id": "4fa9e1b7-c3d8-50df-8b47-4b5f3fc355a2",
+      "text": "Kéo cưa lừa xẻ\nÔng thợ nào khỏe\nVề ăn cơm vua\nÔng thợ nào thua\nVề bú tí mẹ",
+      "type": "ca-dao",
+      "poeticForm": "dong-dao",
+      "categories": [
+        "dong-dao-tuoi-tho"
+      ],
+      "keywords": [
+        "kéo",
+        "cưa",
+        "lừa",
+        "xẻ",
+        "thợ",
+        "đồng dao"
+      ],
+      "meaning": "Bài đồng dao dùng trong trò chơi hai trẻ ngồi đối diện cầm tay đẩy qua kéo lại như bác thợ mộc xẻ gỗ, tạo không khí vui tươi rộn ràng.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Ca dao người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "keo cua lua xe ong tho nao khoe ve an com vua ong tho nao thua ve bu ti me"
+    },
+    {
+      "id": "70df97e9-a1f7-546b-b967-7ae015badc56",
+      "text": "Chi chi chành chành\nCái đanh thổi lửa\nCon ngựa chết trương\nTam vương ngũ đế\nCấp kế đi tìm\nÙ à ù ập",
+      "type": "ca-dao",
+      "poeticForm": "dong-dao",
+      "categories": [
+        "dong-dao-tuoi-tho"
+      ],
+      "keywords": [
+        "chi",
+        "chành",
+        "đanh",
+        "thổi",
+        "lửa",
+        "đồng dao"
+      ],
+      "meaning": "Bài đồng dao cổ gắn với trò chơi đặt ngón trỏ vào lòng bàn tay bạn và nhanh tay rút ra trước khi chữ cuối cất lên, rèn sự nhanh nhạy.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Ca dao người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "chi chi chanh chanh cai danh thoi lua con ngua chet truong tam vuong ngu de cap ke di tim u a u ap"
+    },
+    {
+      "id": "7d5f5f77-8152-512f-8924-25d13a20da3e",
+      "text": "Nu na nu nống\nCái bống nằm trong\nCon ong nằm ngoài\nCủ khoai chấm mật\nBụt ngồi bụt khóc\nCon cóc nhảy ra\nCon gà ú ụ\nNhà mụ thổi xôi\nNhà tôi nấu chè\nTay xòe chân rụt",
+      "type": "ca-dao",
+      "poeticForm": "dong-dao",
+      "categories": [
+        "dong-dao-tuoi-tho"
+      ],
+      "keywords": [
+        "nu",
+        "na",
+        "nống",
+        "bống",
+        "nằm",
+        "đồng dao"
+      ],
+      "meaning": "Bài đồng dao truyền thống gắn với trò chơi duỗi chân vỗ nhịp theo từng chữ, giúp trẻ nhận biết nhịp điệu và tên gọi con vật, món ăn dân dã.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Ca dao người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "nu na nu nong cai bong nam trong con ong nam ngoai cu khoai cham mat but ngoi but khoc con coc nhay ra con ga u u nha mu thoi xoi nha toi nau che tay xoe chan rut"
+    },
+    {
+      "id": "4a2e51d0-e108-5995-9820-bd20e2c9e954",
+      "text": "Rồng rắn lên mây\nCó cây lúc lắc\nHỏi thăm thầy thuốc\nCó nhà hay không?",
+      "type": "ca-dao",
+      "poeticForm": "dong-dao",
+      "categories": [
+        "dong-dao-tuoi-tho"
+      ],
+      "keywords": [
+        "rồng",
+        "rắn",
+        "mây",
+        "cây",
+        "lúc",
+        "đồng dao"
+      ],
+      "meaning": "Khúc hát mở đầu trò chơi tập thể nối đuôi nhau làm rồng rắn đối đáp với thầy thuốc, rèn tinh thần đồng đội và sự khéo léo.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Ca dao người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "rong ran len may co cay luc lac hoi tham thay thuoc co nha hay khong"
+    },
+    {
+      "id": "78ca5ab1-b637-519d-982d-1a15e91165fe",
+      "text": "Tập tầm vông\nTay không tay có\nTập tầm vó\nTay có tay không\nTay nào có? Tay nào không?",
+      "type": "ca-dao",
+      "poeticForm": "dong-dao",
+      "categories": [
+        "dong-dao-tuoi-tho"
+      ],
+      "keywords": [
+        "tập",
+        "tầm",
+        "vông",
+        "tay",
+        "vó",
+        "đồng dao"
+      ],
+      "meaning": "Bài đồng dao vui nhộn dùng trong trò chơi giấu viên sỏi trong bàn tay rồi đố bạn đoán đúng tay có vật, luyện khả năng phán đoán cho trẻ.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Ca dao người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "tap tam vong tay khong tay co tap tam vo tay co tay khong tay nao co tay nao khong"
+    },
+    {
+      "id": "0b171867-deff-5e0a-b25b-87d2e94c3656",
+      "text": "Thả đỉa ba ba\nChớ bắt đàn bà\nPhải tội đàn ông\nCơm trắng như bông\nGạo tiền như nước\nĐổ mắm đổ muối\nĐổ chuối hạt tiêu\nĐổ niêu nước chè\nĐổ phải nhà nào\nNhà ấy phải chịu",
+      "type": "ca-dao",
+      "poeticForm": "dong-dao",
+      "categories": [
+        "dong-dao-tuoi-tho"
+      ],
+      "keywords": [
+        "thả",
+        "đỉa",
+        "chớ",
+        "bắt",
+        "đàn",
+        "đồng dao"
+      ],
+      "meaning": "Bài đồng dao truyền miệng trong trò chơi dân gian chọn người làm đỉa rượt đuổi qua sông, phản ánh sinh hoạt mộc mạc chốn đồng quê.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Ca dao người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "tha dia ba ba cho bat dan ba phai toi dan ong com trang nhu bong gao tien nhu nuoc do mam do muoi do chuoi hat tieu do nieu nuoc che do phai nha nao nha ay phai chiu"
+    },
+    {
+      "id": "b2085e73-187e-51c1-98f8-82cd30c82da0",
+      "text": "Lúa ngô là cô đậu nành\nĐậu nành là anh dưa chuột\nDưa chuột là ruột dưa gang\nDưa gang là nàng dưa hấu\nDưa hấu là cậu lúa ngô",
+      "type": "ca-dao",
+      "poeticForm": "dong-dao",
+      "categories": [
+        "dong-dao-tuoi-tho",
+        "kinh-nghiem-nong-nghiep"
+      ],
+      "keywords": [
+        "lúa",
+        "ngô",
+        "cô",
+        "đậu",
+        "nành",
+        "đồng dao"
+      ],
+      "meaning": "Bài đồng dao vòng tròn nối tên các loài cây quả quen thuộc theo lối vần điệu hóm hỉnh, giúp trẻ nhớ tên nông sản quê hương.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Ca dao người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "lua ngo la co dau nanh dau nanh la anh dua chuot dua chuot la ruot dua gang dua gang la nang dua hau dua hau la cau lua ngo"
+    },
+    {
+      "id": "69496b94-802f-5c3f-841d-c74eba7aff91",
+      "text": "Xúc xắc xúc xẻ\nNăm mới năm mẻ\nNhà nào còn thức\nMở cửa cho chúng tôi\nBước lên thềm cao, thấy đôi rồng ấp\nBước xuống thềm thấp, thấy đôi rồng chầu\nBước ra đằng sau, thấy nhà ngói lợp\nVoi ông còn buộc, ngựa ông còn cầm\nÔng sống một trăm linh năm tuổi lẻ\nVợ ông sinh đẻ đứa con tốt lành",
+      "type": "ca-dao",
+      "poeticForm": "dong-dao",
+      "categories": [
+        "dong-dao-tuoi-tho",
+        "am-thuc-phong-tuc"
+      ],
+      "keywords": [
+        "xúc",
+        "xắc",
+        "xẻ",
+        "mẻ",
+        "nhà",
+        "đồng dao"
+      ],
+      "meaning": "Bài đồng dao chúc Tết cổ truyền của trẻ nhỏ khi cầm ống tre đựng tiền xu gõ nhịp mừng xuân, cầu chúc gia chủ phúc thọ an khang.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "bac-bo",
+      "source": "Kho tàng Ca dao người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "xuc xac xuc xe nam moi nam me nha nao con thuc mo cua cho chung toi buoc len them cao thay doi rong ap buoc xuong them thap thay doi rong chau buoc ra dang sau thay nha ngoi lop voi ong con buoc ngua ong con cam ong song mot tram linh nam tuoi le vo ong sinh de dua con tot lanh"
+    },
+    {
+      "id": "28f15846-2dbe-5164-a698-ec9906c18574",
+      "text": "Bắc kim thang\nCà lang bí rợ\nCột qua kèo\nLà kèo qua cột\nChú bán dầu\nQua cầu mà té\nChú bán ếch\nỞ lại làm chi\nCon le le\nĐánh trống thổi kèn\nCon bìm bịp\nThổi tò tí te, tò te",
+      "type": "ca-dao",
+      "poeticForm": "dong-dao",
+      "categories": [
+        "dong-dao-tuoi-tho"
+      ],
+      "keywords": [
+        "bắc",
+        "kim",
+        "thang",
+        "cà",
+        "lang",
+        "đồng dao"
+      ],
+      "meaning": "Bài đồng dao Nam Bộ rộn ràng giàu nhạc tính với hình ảnh làng quê sông nước, gắn liền tuổi thơ nhiều thế hệ.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "nam-bo",
+      "source": "Kho tàng Ca dao người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "bac kim thang ca lang bi ro cot qua keo la keo qua cot chu ban dau qua cau ma te chu ban ech o lai lam chi con le le danh trong thoi ken con bim bip thoi to ti te to te"
+    },
+    {
+      "id": "6a3e6112-2d5a-54c5-93b9-467f32192b9e",
+      "text": "Bà còng đi chợ trời mưa\nCái tôm cái tép đi đưa bà còng\nĐưa bà đến quãng đường cong\nĐưa bà vào tận ngõ trong nhà bà\nTiền bà trong túi rơi ra\nTép tôm nhặt được trả bà mua rau",
+      "type": "ca-dao",
+      "poeticForm": "dong-dao",
+      "categories": [
+        "dong-dao-tuoi-tho",
+        "dao-ly"
+      ],
+      "keywords": [
+        "còng",
+        "chợ",
+        "trời",
+        "mưa",
+        "tôm",
+        "đồng dao"
+      ],
+      "meaning": "Bài đồng dao đáng yêu kể chuyện tôm tép giúp đỡ bà còng ngày mưa và nhặt của rơi trả lại, gieo vào lòng trẻ bài học nhân ái trung thực.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Ca dao người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "ba cong di cho troi mua cai tom cai tep di dua ba cong dua ba den quang duong cong dua ba vao tan ngo trong nha ba tien ba trong tui roi ra tep tom nhat duoc tra ba mua rau"
+    },
+    {
+      "id": "ea46e7ff-53ba-50a5-a699-a00af00c6359",
+      "text": "Cái bống là cái bống bang\nKhéo sảy, khéo sàng cho mẹ nấu cơm\nMẹ bống đi chợ đường trơn\nBống ra gánh đỡ chạy cơn mưa ròng",
+      "type": "ca-dao",
+      "poeticForm": "dong-dao",
+      "categories": [
+        "dong-dao-tuoi-tho",
+        "gia-dinh"
+      ],
+      "keywords": [
+        "bống",
+        "bang",
+        "khéo",
+        "sảy",
+        "sàng",
+        "đồng dao"
+      ],
+      "meaning": "Bài đồng dao mộc mạc ngợi khen bé Bống chăm chỉ, biết phụ giúp mẹ việc nhà và lo lắng đón mẹ giữa trời mưa trơn trượt.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Ca dao người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "cai bong la cai bong bang kheo say kheo sang cho me nau com me bong di cho duong tron bong ra ganh do chay con mua rong"
+    },
+    {
+      "id": "c94f8908-e8c9-5cf1-ac82-764beabff77e",
+      "text": "Gánh gánh gồng gồng\nGánh sông gánh núi\nGánh củi gánh cành\nTa chạy cho nhanh\nVề xây nhà bếp\nNấu nồi cơm nếp\nChia ra năm phần\nMột phần cho mẹ\nMột phần cho cha\nMột phần cho bà\nMột phần cho chị\nMột phần cho anh",
+      "type": "ca-dao",
+      "poeticForm": "dong-dao",
+      "categories": [
+        "dong-dao-tuoi-tho",
+        "gia-dinh"
+      ],
+      "keywords": [
+        "gánh",
+        "gồng",
+        "sông",
+        "núi",
+        "củi",
+        "đồng dao"
+      ],
+      "meaning": "Khúc đồng dao vui tươi về sự sẻ chia, tình cảm gắn bó ấm áp dành phần ngon cho từng thành viên trong gia đình.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Ca dao người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "ganh ganh gong gong ganh song ganh nui ganh cui ganh canh ta chay cho nhanh ve xay nha bep nau noi com nep chia ra nam phan mot phan cho me mot phan cho cha mot phan cho ba mot phan cho chi mot phan cho anh"
+    },
+    {
+      "id": "f8da0ce2-2c74-533f-ae15-3b528f6f60bf",
+      "text": "Con vỏi, con voi\nCái vòi đi trước\nHai chân trước đi trước\nHai chân sau đi sau\nCòn cái đuôi đi sau rốt\nTôi xin kể nốt\nCái chuyện con voi",
+      "type": "ca-dao",
+      "poeticForm": "dong-dao",
+      "categories": [
+        "dong-dao-tuoi-tho"
+      ],
+      "keywords": [
+        "vỏi",
+        "voi",
+        "vòi",
+        "trước",
+        "chân",
+        "đồng dao"
+      ],
+      "meaning": "Bài đồng dao hóm hỉnh theo lối kể lặp vòng tả dáng đi con voi, mang lại tiếng cười sảng khoái cho trẻ nhỏ.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Ca dao người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "con voi con voi cai voi di truoc hai chan truoc di truoc hai chan sau di sau con cai duoi di sau rot toi xin ke not cai chuyen con voi"
+    },
+    {
+      "id": "b5f2117d-9e97-5508-ae52-7e4f83d62b6a",
+      "text": "Đầu năm mua muối, cuối năm mua vôi",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "am-thuc-phong-tuc"
+      ],
+      "keywords": [
+        "đầu",
+        "mua",
+        "muối",
+        "cuối",
+        "vôi",
+        "phong tục"
+      ],
+      "meaning": "Phong tục đẹp truyền thống của người Việt: đầu xuân mua muối cầu tình cảm mặn nồng sung túc, cuối năm mua vôi quét nhà xua đi điều xui rủi.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "dau nam mua muoi cuoi nam mua voi"
+    },
+    {
+      "id": "9cf6d64b-e9ce-5377-9349-773bc3060293",
+      "text": "Thịt mỡ, dưa hành, câu đối đỏ,\nCây nêu, tràng pháo, bánh chưng xanh",
+      "type": "ca-dao",
+      "poeticForm": "tu-do",
+      "categories": [
+        "am-thuc-phong-tuc",
+        "que-huong"
+      ],
+      "keywords": [
+        "thịt",
+        "mỡ",
+        "dưa",
+        "hành",
+        "câu",
+        "tết"
+      ],
+      "meaning": "Hai câu đối cổ khắc họa trọn vẹn hương vị và biểu tượng thiêng liêng của Tết cổ truyền dân tộc Việt Nam.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Ca dao người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "thit mo dua hanh cau doi do cay neu trang phao banh chung xanh"
+    },
+    {
+      "id": "f33d6dc9-85b2-56c6-9f8c-b4db34b482d6",
+      "text": "Cốm Vòng, gạo tám Mễ Trì,\nTương Bần, húng Láng còn gì ngon hơn",
+      "type": "ca-dao",
+      "poeticForm": "luc-bat",
+      "categories": [
+        "am-thuc-phong-tuc",
+        "que-huong"
+      ],
+      "keywords": [
+        "cốm",
+        "vòng",
+        "gạo",
+        "mễ",
+        "trì",
+        "cốm vòng"
+      ],
+      "meaning": "Tôn vinh những đặc sản ẩm thực tinh túy nổi tiếng đất Bắc đã đi vào ký ức văn hóa Kinh kỳ.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "bac-bo",
+      "source": "Kho tàng Ca dao người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "com vong gao tam me tri tuong ban hung lang con gi ngon hon"
+    },
+    {
+      "id": "43f5ca1c-d6c2-55ce-8421-0c4436d81b06",
+      "text": "Dưa La, húng Láng, ngổ Đầm,\nCá rô đầm Sét, sâm cầm Hồ Tây",
+      "type": "ca-dao",
+      "poeticForm": "luc-bat",
+      "categories": [
+        "am-thuc-phong-tuc",
+        "que-huong"
+      ],
+      "keywords": [
+        "dưa",
+        "la",
+        "húng",
+        "láng",
+        "ngổ",
+        "thăng long"
+      ],
+      "meaning": "Nhắc nhớ năm món ngon tiến Vua trứ danh gắn liền với địa danh làng nghề quanh kinh thành Thăng Long xưa.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "bac-bo",
+      "source": "Kho tàng Ca dao người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "dua la hung lang ngo dam ca ro dam set sam cam ho tay"
+    },
+    {
+      "id": "2df024fb-66ab-5251-9840-e714cebcf7bf",
+      "text": "Cơm tẻ mẹ ruột",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "am-thuc-phong-tuc",
+        "triet-ly-cuoc-song"
+      ],
+      "keywords": [
+        "cơm",
+        "tẻ",
+        "mẹ",
+        "ruột",
+        "cơm tẻ"
+      ],
+      "meaning": "Khẳng định giá trị bền vững của những điều giản dị, thiết yếu nhất: thức ăn ngon lạ đến mấy cũng không thể thay thế cơm tẻ hằng ngày như tình mẹ ruột.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "com te me ruot"
+    },
+    {
+      "id": "1cea8c48-775d-5390-8c95-d3e46bc4fdb2",
+      "text": "Khách đến nhà không trà thì bánh",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "am-thuc-phong-tuc",
+        "ung-xu"
+      ],
+      "keywords": [
+        "khách",
+        "nhà",
+        "trà",
+        "bánh",
+        "hiếu khách"
+      ],
+      "meaning": "Thể hiện nét đẹp hiếu khách chu đáo của người Việt: dù gia cảnh giản dị vẫn luôn có chén trà, miếng bánh tiếp đãi người ghé thăm.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "khach den nha khong tra thi banh"
+    },
+    {
+      "id": "8f6739be-aed0-5e8f-baf5-7e62d2b4cdf1",
+      "text": "Khăn thương nhớ ai,\nKhăn rơi xuống đất\nKhăn thương nhớ ai,\nKhăn vắt lên vai\nKhăn thương nhớ ai,\nKhăn chùi nước mắt\nĐèn thương nhớ ai,\nMà đèn không tắt\nMắt thương nhớ ai,\nMắt ngủ không yên\nĐêm qua em những lo phiền,\nLo vì một nỗi không yên một bề",
+      "type": "ca-dao",
+      "poeticForm": "tu-do",
+      "categories": [
+        "tinh-yeu"
+      ],
+      "keywords": [
+        "khăn",
+        "thương",
+        "nhớ",
+        "rơi",
+        "đất",
+        "nhớ thương"
+      ],
+      "meaning": "Bài ca dao kinh điển mượn hình ảnh khăn, đèn và đôi mắt để diễn tả nỗi nhớ thương khắc khoải, thao thức suốt đêm thâu của người đang yêu.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Ca dao người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "khan thuong nho ai khan roi xuong dat khan thuong nho ai khan vat len vai khan thuong nho ai khan chui nuoc mat den thuong nho ai ma den khong tat mat thuong nho ai mat ngu khong yen dem qua em nhung lo phien lo vi mot noi khong yen mot be"
+    },
+    {
+      "id": "cfa71427-557a-5666-89dc-ed7dab0f2a8a",
+      "text": "Trúc xinh trúc mọc bờ ao,\nEm xinh em đứng nơi nào cũng xinh\nTrúc xinh trúc mọc đầu đình,\nEm xinh em đứng một mình cũng xinh",
+      "type": "ca-dao",
+      "poeticForm": "luc-bat",
+      "categories": [
+        "tinh-yeu"
+      ],
+      "keywords": [
+        "trúc",
+        "xinh",
+        "mọc",
+        "bờ",
+        "ao",
+        "trúc xinh"
+      ],
+      "meaning": "Khúc hát giao duyên duyên dáng ví vẻ đẹp thanh tao, tự nhiên của cô gái quê như khóm trúc xanh duyên dáng ở bất cứ nơi đâu.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Ca dao người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "truc xinh truc moc bo ao em xinh em dung noi nao cung xinh truc xinh truc moc dau dinh em xinh em dung mot minh cung xinh"
+    },
+    {
+      "id": "e3bcec6c-67d8-5493-89e2-20a192203da7",
+      "text": "Trèo lên cây khế nửa ngày,\nAi làm chua xót lòng này, khế ơi!\nMặt trăng sánh với mặt trời,\nSao Hôm sánh với sao Mai chằng chằng\nMình ơi! Có nhớ ta chăng?\nTa như sao Vượt chờ trăng giữa trời",
+      "type": "ca-dao",
+      "poeticForm": "luc-bat",
+      "categories": [
+        "tinh-yeu"
+      ],
+      "keywords": [
+        "trèo",
+        "cây",
+        "khế",
+        "nửa",
+        "ngày",
+        "sao vượt"
+      ],
+      "meaning": "Nỗi lòng chua xót, thủy chung son sắt và khát khao chờ đợi người thương tựa sao Vượt đợi ánh trăng giữa bầu trời đêm.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Ca dao người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "treo len cay khe nua ngay ai lam chua xot long nay khe oi mat trang sanh voi mat troi sao hom sanh voi sao mai chang chang minh oi co nho ta chang ta nhu sao vuot cho trang giua troi"
+    },
+    {
+      "id": "b7abf440-a7c6-5293-9efe-7fc1fc5689d6",
+      "text": "Chớ nghe lời phỉnh, tiếng phờ,\nThò tay vào lờ, mắc kẹt cái hom",
+      "type": "ca-dao",
+      "poeticForm": "luc-bat",
+      "categories": [
+        "ung-xu",
+        "triet-ly-cuoc-song"
+      ],
+      "keywords": [
+        "chớ",
+        "nghe",
+        "lời",
+        "phỉnh",
+        "tiếng",
+        "cái hom"
+      ],
+      "meaning": "Lời răn dạy tinh tế hãy tỉnh táo trước những lời đường mật ngon ngọt để không mắc bẫy hay rơi vào thế tiến thoái lưỡng nan.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Ca dao người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "cho nghe loi phinh tieng pho tho tay vao lo mac ket cai hom"
+    },
+    {
+      "id": "9ee1c4de-4153-5e82-9013-a95fac3df3e8",
+      "text": "Chồng giận thì vợ bớt lời,\nCơm sôi bớt lửa, một đời không khê",
+      "type": "ca-dao",
+      "poeticForm": "luc-bat",
+      "categories": [
+        "gia-dinh",
+        "ung-xu"
+      ],
+      "keywords": [
+        "chồng",
+        "giận",
+        "vợ",
+        "bớt",
+        "lời",
+        "vợ chồng"
+      ],
+      "meaning": "Kinh nghiệm giữ lửa hạnh phúc vợ chồng: khi một người nóng giận thì người kia biết nhường nhịn hạ giọng, tựa bớt lửa khi cơm sôi để giữ trọn hòa khí.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Ca dao người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Ca_dao_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "chong gian thi vo bot loi com soi bot lua mot doi khong khe"
+    },
+    {
+      "id": "9c259ddb-8d1b-5bda-8747-aaed90aab996",
+      "text": "Ở chọn nơi, chơi chọn bạn",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "ban-be-thay-tro",
+        "dao-ly",
+        "ung-xu"
+      ],
+      "keywords": [
+        "chọn",
+        "nơi",
+        "chơi",
+        "bạn",
+        "chọn bạn"
+      ],
+      "meaning": "Khuyên răn người biết lựa chọn môi trường sống lành mạnh và kết giao với bạn tốt để cùng học hỏi, giữ gìn nhân cách.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "o chon noi choi chon ban"
+    },
+    {
+      "id": "7c82b007-de78-594b-bcf7-583ac8548113",
+      "text": "Văn ôn, võ luyện",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "hoc-tap",
+        "lao-dong"
+      ],
+      "keywords": [
+        "văn",
+        "ôn",
+        "võ",
+        "luyện",
+        "rèn luyện"
+      ],
+      "meaning": "Đề cao tinh thần rèn luyện thường xuyên và bền bỉ: học chữ phải ôn lại luôn mới nhớ sâu, tập võ phải luyện tập hằng ngày mới tinh thông.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "van on vo luyen"
+    },
+    {
+      "id": "eb3c00c7-f933-50cb-9db4-fd003c9471a8",
+      "text": "Cần cù bù thông minh",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "hoc-tap",
+        "lao-dong",
+        "dao-ly"
+      ],
+      "keywords": [
+        "cần",
+        "cù",
+        "bù",
+        "thông",
+        "minh",
+        "chăm chỉ"
+      ],
+      "meaning": "Khẳng định sự siêng năng, chịu khó và kiên trì nỗ lực có thể khỏa lấp hạn chế về thiên tư, giúp con người gặt hái thành công.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "can cu bu thong minh"
+    },
+    {
+      "id": "665a2b18-beac-5095-a9d0-27a2786455a8",
+      "text": "Nét chữ, nết người",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "hoc-tap",
+        "dao-ly"
+      ],
+      "keywords": [
+        "nét",
+        "chữ",
+        "nết",
+        "người",
+        "rèn chữ"
+      ],
+      "meaning": "Nhìn nét chữ viết ngay ngắn, cẩn thận có thể thấy phần nào tính cách nề nếp, sự điềm tĩnh và rèn giũa của mỗi con người.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "net chu net nguoi"
+    },
+    {
+      "id": "22ef3c96-3a91-5de7-a13f-efb4dfea0b21",
+      "text": "Đi hỏi già, về nhà hỏi trẻ",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "ung-xu",
+        "triet-ly-cuoc-song"
+      ],
+      "keywords": [
+        "hỏi",
+        "già",
+        "nhà",
+        "trẻ",
+        "kinh nghiệm"
+      ],
+      "meaning": "Khuyên cách ứng xử khiêm tốn cầu thị: việc ngoài xã hội hỏi người lớn tuổi từng trải, còn chuyện kín đáo trong nhà trẻ nhỏ thường nói thật nhất.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "di hoi gia ve nha hoi tre"
+    },
+    {
+      "id": "0d8e3b68-ed70-5d91-8df9-92ef937cb431",
+      "text": "Tiên trách kỷ, hậu trách nhân",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "dao-ly",
+        "ung-xu"
+      ],
+      "keywords": [
+        "tiên",
+        "trách",
+        "kỷ",
+        "hậu",
+        "nhân",
+        "tự kiểm điểm"
+      ],
+      "meaning": "Nguyên tắc tu thân và đối nhân xử thế cao đẹp: trước mọi sai sót hay mâu thuẫn, hãy tự kiểm điểm bản thân mình trước rồi mới xét đến lỗi người khác.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "tien trach ky hau trach nhan"
+    },
+    {
+      "id": "30be7a34-a4f4-5224-8582-58d8edb02a84",
+      "text": "Nhất nghệ tinh, nhất thân vinh",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "lao-dong",
+        "hoc-tap"
+      ],
+      "keywords": [
+        "nghệ",
+        "tinh",
+        "thân",
+        "vinh",
+        "nghề nghiệp"
+      ],
+      "meaning": "Khuyên con người tập trung trau dồi thật giỏi một nghề chuyên môn để có chỗ đứng vững vàng, tự lập và được trọng vọng suốt đời.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "nhat nghe tinh nhat than vinh"
+    },
+    {
+      "id": "5ead1ec4-e477-5185-8542-7226eef99403",
+      "text": "Nhất sĩ, nhì nông,\nHết gạo chạy rông, nhất nông nhì sĩ",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "lao-dong",
+        "kinh-nghiem-nong-nghiep",
+        "triet-ly-cuoc-song"
+      ],
+      "keywords": [
+        "sĩ",
+        "nhì",
+        "nông",
+        "hết",
+        "gạo",
+        "sĩ nông"
+      ],
+      "meaning": "Chiêm nghiệm sâu sắc về giá trị thực tế: lúc bình thường trọng kẻ sĩ đọc sách, nhưng khi thiếu đói mất mùa thì nghề nông làm ra hạt gạo đứng hàng đầu.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "nhat si nhi nong het gao chay rong nhat nong nhi si"
+    },
+    {
+      "id": "78f9375e-82cf-52f6-a532-75c142381270",
+      "text": "Buôn có bạn, bán có phường",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "ban-be-thay-tro",
+        "lao-dong"
+      ],
+      "keywords": [
+        "buôn",
+        "bạn",
+        "bán",
+        "phường",
+        "buôn bán"
+      ],
+      "meaning": "Kinh nghiệm làm ăn buôn bán cần liên kết thành hội nhóm, nương tựa chia sẻ thông tin và giữ uy tín chung thay vì đơn độc lẻ loi.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "buon co ban ban co phuong"
+    },
+    {
+      "id": "50b0bcc0-6da3-5745-badd-52882d638dcc",
+      "text": "Trẻ cậy cha, già cậy con",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "gia-dinh",
+        "dao-ly"
+      ],
+      "keywords": [
+        "trẻ",
+        "cậy",
+        "cha",
+        "già",
+        "hiếu thảo"
+      ],
+      "meaning": "Thể hiện quy luật nghĩa tình nối tiếp giữa các thế hệ: cha mẹ chở che nuôi nấng con thơ và con cái phụng dưỡng, làm điểm tựa khi cha mẹ về già.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "tre cay cha gia cay con"
+    },
+    {
+      "id": "38c879ef-4ad0-5818-a1f8-40eac0488bc0",
+      "text": "Gái có công, chồng chẳng phụ",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "gia-dinh",
+        "dao-ly"
+      ],
+      "keywords": [
+        "gái",
+        "công",
+        "chồng",
+        "chẳng",
+        "phụ",
+        "nghĩa vợ chồng"
+      ],
+      "meaning": "Ca ngợi đức hạnh thủy chung, tần tảo hy sinh của người vợ sẽ luôn được người chồng trân trọng, đền đáp xứng đáng.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "gai co cong chong chang phu"
+    },
+    {
+      "id": "9f77efb9-7d0d-5af5-bea4-ccfb3d95ca9b",
+      "text": "Bệnh từ miệng vào, họa từ miệng ra",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "ung-xu",
+        "triet-ly-cuoc-song"
+      ],
+      "keywords": [
+        "bệnh",
+        "miệng",
+        "họa",
+        "từ",
+        "vào",
+        "lời nói"
+      ],
+      "meaning": "Lời nhắc nhở thận trọng cả trong ăn uống giữ gìn sức khỏe lẫn lời ăn tiếng nói hàng ngày để tránh rước họa vào thân.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "benh tu mieng vao hoa tu mieng ra"
+    },
+    {
+      "id": "f0014eb5-358e-5b89-b629-55cb315f0ce0",
+      "text": "Già néo đứt dây",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "ung-xu",
+        "triet-ly-cuoc-song"
+      ],
+      "keywords": [
+        "già",
+        "néo",
+        "đứt",
+        "dây",
+        "chừng mực"
+      ],
+      "meaning": "Khuyên con người biết chừng mực, mềm dẻo trong giải quyết mâu thuẫn; nếu ép buộc căng thẳng thái quá sự việc sẽ đổ vỡ không cứu vãn được.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "gia neo dut day"
+    },
+    {
+      "id": "f605d3c2-8e77-5b80-8a3f-86483b03e2fe",
+      "text": "Trâu chậm uống nước đục",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "triet-ly-cuoc-song",
+        "lao-dong"
+      ],
+      "keywords": [
+        "trâu",
+        "chậm",
+        "uống",
+        "nước",
+        "đục",
+        "cơ hội"
+      ],
+      "meaning": "Nhắc nhở sự nhanh nhạy, chủ động nắm bắt thời cơ; người chậm chân do dự thường chỉ nhận lại phần thiệt thòi sau cùng.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "trau cham uong nuoc duc"
+    },
+    {
+      "id": "d3c0e843-5f2b-53a4-b2f5-b71803749843",
+      "text": "Trâu bò húc nhau, ruồi muỗi chết",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "triet-ly-cuoc-song"
+      ],
+      "keywords": [
+        "trâu",
+        "bò",
+        "húc",
+        "nhau",
+        "ruồi",
+        "vạ lây"
+      ],
+      "meaning": "Phản ánh thực tế chua chát khi các thế lực lớn giao tranh xung đột, những người dân nhỏ bé vô can xung quanh lại phải chịu vạ lây.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "trau bo huc nhau ruoi muoi chet"
+    },
+    {
+      "id": "f0825355-5944-5f88-8221-ca306461487b",
+      "text": "Của bền tại người",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "triet-ly-cuoc-song",
+        "lao-dong"
+      ],
+      "keywords": [
+        "bền",
+        "tại",
+        "của",
+        "người",
+        "giữ gìn"
+      ],
+      "meaning": "Đồ vật hay tài sản có giữ gìn được lâu bền hay không phần lớn phụ thuộc vào ý thức nâng niu, bảo quản của người sử dụng.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "cua ben tai nguoi"
+    },
+    {
+      "id": "f3c555e5-6392-543a-81ad-02c12874096d",
+      "text": "Thả con săn sắt, bắt con cá rô",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "triet-ly-cuoc-song",
+        "ung-xu"
+      ],
+      "keywords": [
+        "thả",
+        "săn",
+        "sắt",
+        "bắt",
+        "cá",
+        "tính toán"
+      ],
+      "meaning": "Ví việc biết chấp nhận bỏ ra cái lợi nhỏ trước mắt để thu về thành quả lớn hơn hoặc lâu dài hơn về sau.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "tha con san sat bat con ca ro"
+    },
+    {
+      "id": "ab522c61-a961-5f0f-bb4c-5105b4dc3b0e",
+      "text": "Con giun xéo lắm cũng quằn",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "triet-ly-cuoc-song",
+        "dao-ly"
+      ],
+      "keywords": [
+        "giun",
+        "xéo",
+        "quằn",
+        "con",
+        "lắm",
+        "giới hạn"
+      ],
+      "meaning": "Cảnh tỉnh đừng ỷ thế chèn ép người yếu đuối quá đáng; sự chịu đựng của con người luôn có giới hạn, bị dồn ép đến cùng sẽ vùng lên phản kháng.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "con giun xeo lam cung quan"
+    },
+    {
+      "id": "ae437d83-ae0c-5f13-980d-da0f9ad753c8",
+      "text": "Tức nước vỡ bờ",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "triet-ly-cuoc-song",
+        "ung-xu"
+      ],
+      "keywords": [
+        "tức",
+        "nước",
+        "vỡ",
+        "bờ",
+        "bùng nổ"
+      ],
+      "meaning": "Ví quy luật tự nhiên và xã hội: khi áp bức, dồn nén tích tụ vượt quá sức chịu đựng thì nhất định sẽ bùng nổ dữ dội.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "tuc nuoc vo bo"
+    },
+    {
+      "id": "23597a77-3d1f-5380-b901-7a554235912d",
+      "text": "Cáo chết ba năm quay đầu về núi",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "que-huong",
+        "dao-ly"
+      ],
+      "keywords": [
+        "cáo",
+        "chết",
+        "quay",
+        "đầu",
+        "núi",
+        "cội nguồn"
+      ],
+      "meaning": "Ca ngợi tình cảm sâu nặng hướng về nguồn cội: loài vật còn nhớ nơi sinh trưởng, huống chi con người luôn nặng lòng với quê cha đất tổ.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "cao chet ba nam quay dau ve nui"
+    },
+    {
+      "id": "e8707056-3fe5-51f6-bc0b-424669bf3910",
+      "text": "Điếc không sợ súng",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "cham-biem",
+        "triet-ly-cuoc-song"
+      ],
+      "keywords": [
+        "điếc",
+        "sợ",
+        "súng",
+        "không",
+        "liều lĩnh"
+      ],
+      "meaning": "Ví những người thiếu hiểu biết, không nhận ra mối nguy hiểm nên tỏ ra liều lĩnh, bạo gan một cách mù quáng.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "diec khong so sung"
+    },
+    {
+      "id": "fb417467-110f-5e00-9c70-4352654724a5",
+      "text": "Chó chê mèo lắm lông",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "cham-biem",
+        "ung-xu"
+      ],
+      "keywords": [
+        "chó",
+        "chê",
+        "mèo",
+        "lông",
+        "tự soi mình"
+      ],
+      "meaning": "Chế giễu thói hay chê bai, soi mói khuyết điểm của người khác trong khi chính bản thân mình cũng mắc đúng nhược điểm ấy.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "cho che meo lam long"
+    },
+    {
+      "id": "f9195f7e-256e-5192-a04f-4fd1e48fe7aa",
+      "text": "Cha chung không ai khóc",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "cham-biem",
+        "triet-ly-cuoc-song"
+      ],
+      "keywords": [
+        "cha",
+        "chung",
+        "khóc",
+        "không",
+        "ai",
+        "trách nhiệm"
+      ],
+      "meaning": "Phê phán thói cha chung vô trách nhiệm, việc gì thuộc về tập thể nhưng thiếu phân công rõ ràng thì dễ bị bỏ bê, đùn đẩy.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "cha chung khong ai khoc"
+    },
+    {
+      "id": "f63eb62b-728f-550f-8fc4-3e065a745145",
+      "text": "Lắm thầy nhiều ma",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "cham-biem",
+        "triet-ly-cuoc-song"
+      ],
+      "keywords": [
+        "thầy",
+        "nhiều",
+        "ma",
+        "lắm",
+        "rối ren"
+      ],
+      "meaning": "Chỉ tình cảnh một việc có quá nhiều người cùng chỉ đạo, can thiệp với ý kiến trái ngược khiến công việc rối ren, hỏng việc.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "lam thay nhieu ma"
+    },
+    {
+      "id": "bf366fb7-47a2-5027-9adf-2a83ad62e617",
+      "text": "Chín người mười ý",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "triet-ly-cuoc-song",
+        "ung-xu"
+      ],
+      "keywords": [
+        "chín",
+        "người",
+        "mười",
+        "ý",
+        "ý kiến"
+      ],
+      "meaning": "Nói về sự đa dạng trong quan điểm của đám đông, mỗi người một cách nghĩ khác nhau nên rất khó đạt được sự đồng thuận ngay.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "chin nguoi muoi y"
+    },
+    {
+      "id": "4cdc4875-9d00-5634-a171-718a1e044742",
+      "text": "Bút sa gà chết",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "triet-ly-cuoc-song",
+        "ung-xu"
+      ],
+      "keywords": [
+        "bút",
+        "sa",
+        "gà",
+        "chết",
+        "cẩn trọng"
+      ],
+      "meaning": "Nhắc nhở sự cẩn trọng tối đa trước khi đặt bút ký kết hoặc đưa ra cam kết bằng văn bản vì khi đã xác lập thì khó lòng thay đổi.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "but sa ga chet"
+    },
+    {
+      "id": "8f4c9de6-29a4-5acb-94ca-7d0af5a21911",
+      "text": "Của thiên trả địa",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "dao-ly",
+        "triet-ly-cuoc-song"
+      ],
+      "keywords": [
+        "thiên",
+        "trả",
+        "địa",
+        "của",
+        "nhân quả"
+      ],
+      "meaning": "Quan niệm nhân quả dân gian: tiền bạc của cải kiếm được bất chính, không do mồ hôi công sức thì rồi cũng nhanh chóng tiêu tán trở về không.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "cua thien tra dia"
+    },
+    {
+      "id": "330540a7-0df5-5e4b-a607-362e1ff977e2",
+      "text": "Thuyền theo lái, gái theo chồng",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "gia-dinh",
+        "triet-ly-cuoc-song"
+      ],
+      "keywords": [
+        "thuyền",
+        "theo",
+        "lái",
+        "gái",
+        "chồng",
+        "hôn nhân"
+      ],
+      "meaning": "Phản ánh nếp sống hôn nhân truyền thống xưa khi người phụ nữ xuất giá gắn bó, đồng lòng và theo nếp nhà bên chồng.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "thuyen theo lai gai theo chong"
+    },
+    {
+      "id": "910aa490-5ee7-5151-baa5-ec234e7060c0",
+      "text": "Có chí làm quan, có gan làm giàu",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "dao-ly",
+        "lao-dong"
+      ],
+      "keywords": [
+        "chí",
+        "quan",
+        "gan",
+        "giàu",
+        "ý chí",
+        "bản lĩnh"
+      ],
+      "meaning": "Đề cao hai phẩm chất tạo nên sự nghiệp lớn: muốn tiến thân công danh phải có ý chí kiên định, muốn gây dựng cơ đồ phải có bản lĩnh dám nghĩ dám làm.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "co chi lam quan co gan lam giau"
+    },
+    {
+      "id": "dd2fad89-e9b1-5df9-a411-3af938e9d8eb",
+      "text": "Miệng ăn núi lở",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "lao-dong",
+        "triet-ly-cuoc-song"
+      ],
+      "keywords": [
+        "miệng",
+        "ăn",
+        "núi",
+        "lở",
+        "tiết kiệm"
+      ],
+      "meaning": "Nhắc nhở nếu chỉ ngồi hưởng thụ tiêu xài mà không chịu lao động làm ra của cải thì dù gia sản lớn đến đâu cũng sẽ cạn kiệt.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "mieng an nui lo"
+    },
+    {
+      "id": "0e241177-14f5-590f-9b1e-427e3dd551e2",
+      "text": "Cờ đến tay ai, người ấy phất",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "triet-ly-cuoc-song"
+      ],
+      "keywords": [
+        "cờ",
+        "tay",
+        "phất",
+        "đến",
+        "ai",
+        "thời cơ"
+      ],
+      "meaning": "Nói về thời vận và cơ hội đổi thay luân phiên trong cuộc đời; khi thời cơ thuộc về ai thì người đó tự tin nắm lấy để phát huy.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "co den tay ai nguoi ay phat"
+    },
+    {
+      "id": "56db5cf5-9dfd-5e8d-9fae-ffbf568591f4",
+      "text": "Quá tam ba bận",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "triet-ly-cuoc-song",
+        "ung-xu"
+      ],
+      "keywords": [
+        "tam",
+        "bận",
+        "quá",
+        "ba",
+        "kiên nhẫn"
+      ],
+      "meaning": "Kinh nghiệm về giới hạn kiên nhẫn hoặc sự lặp lại trong công việc: thử thách đến ba lần là đủ để đánh giá hoặc dừng lại.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "qua tam ba ban"
+    },
+    {
+      "id": "241fbe5b-9640-5c59-b7ca-8ffc884e4c0c",
+      "text": "Chín bỏ làm mười",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "ung-xu",
+        "dao-ly"
+      ],
+      "keywords": [
+        "bỏ",
+        "chín",
+        "làm",
+        "mười",
+        "bao dung"
+      ],
+      "meaning": "Khuyên cách sống độ lượng, biết xí xóa châm chước những thiếu sót vụn vặt cho nhau để giữ gìn tình cảm và hòa khí.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "chin bo lam muoi"
+    },
+    {
+      "id": "5a033792-11a1-5246-b66d-418da40ac3c6",
+      "text": "Tích tiểu thành đại",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "lao-dong",
+        "dao-ly"
+      ],
+      "keywords": [
+        "tích",
+        "tiểu",
+        "thành",
+        "đại",
+        "kiên trì"
+      ],
+      "meaning": "Khuyên sự kiên nhẫn gom góp từ những việc nhỏ, thành quả nhỏ hằng ngày, lâu dần sẽ tạo nên kết quả hoặc cơ nghiệp lớn lao.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "tich tieu thanh dai"
+    },
+    {
+      "id": "8e592208-c188-510f-b616-4b3fce9a71d6",
+      "text": "Dục tốc bất đạt",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "hoc-tap",
+        "triet-ly-cuoc-song"
+      ],
+      "keywords": [
+        "dục",
+        "tốc",
+        "bất",
+        "đạt",
+        "nóng vội"
+      ],
+      "meaning": "Bài học về sự điềm tĩnh: làm việc gì quá nóng vội, đốt cháy giai đoạn thường dễ sai sót và không thể đạt được kết quả như ý.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "duc toc bat dat"
+    },
+    {
+      "id": "f4c8e705-72ea-599a-bb23-43100b19f20b",
+      "text": "Ác giả ác báo",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "dao-ly"
+      ],
+      "keywords": [
+        "ác",
+        "giả",
+        "báo",
+        "nhân quả"
+      ],
+      "meaning": "Khẳng định quy luật nhân quả công bằng của cuộc đời: gieo điều ác, làm hại người khác thì sớm muộn cũng gặt lấy hậu quả tương xứng.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "ac gia ac bao"
+    },
+    {
+      "id": "a8c7f16c-e91d-5ef1-8bee-eeb1024941b9",
+      "text": "Nhân vô thập toàn",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "dao-ly",
+        "ung-xu"
+      ],
+      "keywords": [
+        "nhân",
+        "vô",
+        "thập",
+        "toàn",
+        "bao dung"
+      ],
+      "meaning": "Nhìn nhận thực tế bao dung về bản chất con người: không ai hoàn hảo tuyệt đối mọi mặt, nên biết thông cảm cho khiếm khuyết của nhau.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Kho tàng Tục ngữ người Việt",
+      "sourceURL": "https://vi.wikiquote.org/wiki/T%E1%BB%A5c_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "nhan vo thap toan"
+    },
+    {
+      "id": "a88d0ff0-8f36-5177-bd30-58e6cd5fa32e",
+      "text": "Chân lấm tay bùn",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "lao-dong",
+        "kinh-nghiem-nong-nghiep"
+      ],
+      "keywords": [
+        "chân",
+        "lấm",
+        "tay",
+        "bùn",
+        "lam lũ"
+      ],
+      "meaning": "Miêu tả nỗi vất vả, lam lũ và sự chịu thương chịu khó quanh năm suốt tháng của người nông dân ngoài đồng ruộng.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "chan lam tay bun"
+    },
+    {
+      "id": "737960b9-7d6d-5f81-8aab-7954b0634a3f",
+      "text": "Đầu tắt mặt tối",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "lao-dong",
+        "gia-dinh"
+      ],
+      "keywords": [
+        "đầu",
+        "tắt",
+        "mặt",
+        "tối",
+        "bận rộn"
+      ],
+      "meaning": "Chỉ cảnh làm việc tất bật, bận rộn từ sáng sớm đến tối mịt không lúc nào ngơi tay.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "dau tat mat toi"
+    },
+    {
+      "id": "9598a6ab-38fa-50ec-85b4-40f105898315",
+      "text": "Thức khuya dậy sớm",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "lao-dong",
+        "hoc-tap"
+      ],
+      "keywords": [
+        "thức",
+        "khuya",
+        "dậy",
+        "sớm",
+        "chăm chỉ"
+      ],
+      "meaning": "Ca ngợi nếp sống cần mẫn, siêng năng làm việc hoặc học tập chăm chỉ bất kể đêm muộn hay sáng sớm.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "thuc khuya day som"
+    },
+    {
+      "id": "d6641d56-4b85-57db-951b-86c1e6adc545",
+      "text": "Thắt lưng buộc bụng",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "lao-dong",
+        "triet-ly-cuoc-song"
+      ],
+      "keywords": [
+        "thắt",
+        "lưng",
+        "buộc",
+        "bụng",
+        "tiết kiệm"
+      ],
+      "meaning": "Chỉ sự tằn tiện, dè sẻn hết mức trong chi tiêu sinh hoạt để vượt qua giai đoạn khó khăn, túng thiếu.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "that lung buoc bung"
+    },
+    {
+      "id": "3d1cd88d-6da8-5e9d-8905-40369cc4bbbb",
+      "text": "Bán mặt cho đất, bán lưng cho trời",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "lao-dong",
+        "kinh-nghiem-nong-nghiep"
+      ],
+      "keywords": [
+        "bán",
+        "mặt",
+        "đất",
+        "lưng",
+        "trời",
+        "nông dân"
+      ],
+      "meaning": "Khắc họa công việc đồng áng cực nhọc quanh năm phơi mình giữa mưa nắng của người nông dân Việt Nam.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "ban mat cho dat ban lung cho troi"
+    },
+    {
+      "id": "437cceed-a24a-5af1-928c-94a7fb44d0fc",
+      "text": "Chân ướt chân ráo",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "triet-ly-cuoc-song"
+      ],
+      "keywords": [
+        "chân",
+        "ướt",
+        "ráo",
+        "mới đến"
+      ],
+      "meaning": "Chỉ người vừa mới đặt chân đến một nơi xa lạ hay môi trường công việc mới, mọi thứ còn bỡ ngỡ chưa kịp ổn định.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "chan uot chan rao"
+    },
+    {
+      "id": "795f7ba0-10ca-577e-9655-fd3cc0beaf00",
+      "text": "Cưỡi ngựa xem hoa",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "hoc-tap",
+        "cham-biem"
+      ],
+      "keywords": [
+        "cưỡi",
+        "ngựa",
+        "xem",
+        "hoa",
+        "qua loa"
+      ],
+      "meaning": "Phê phán tác phong làm việc hay tìm hiểu qua loa, đại khái bên ngoài mà không chịu đi sâu nghiên cứu kỹ lưỡng.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "cuoi ngua xem hoa"
+    },
+    {
+      "id": "09f58c26-582c-5701-9eef-10afb140bc92",
+      "text": "Kẻ tám lạng, người nửa cân",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "triet-ly-cuoc-song",
+        "cham-biem"
+      ],
+      "keywords": [
+        "kẻ",
+        "lạng",
+        "nửa",
+        "cân",
+        "ngang sức"
+      ],
+      "meaning": "Ví hai bên ngang tài ngang sức, hoặc cùng có lỗi lầm, khuyết điểm tương đương nhau khó phân hơn kém.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "ke tam lang nguoi nua can"
+    },
+    {
+      "id": "e43c6579-86f5-5724-b82a-ec836a06b246",
+      "text": "Nước mắt cá sấu",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "cham-biem",
+        "ung-xu"
+      ],
+      "keywords": [
+        "nước",
+        "mắt",
+        "cá",
+        "sấu",
+        "giả tạo"
+      ],
+      "meaning": "Ví những giọt nước mắt giả tạo, tỏ vẻ thương cảm xót xa bên ngoài để che đậy lòng dạ nham hiểm hoặc sự vô cảm bên trong.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "nuoc mat ca sau"
+    },
+    {
+      "id": "562addd7-6c96-5ddd-863d-585c0dcec8a9",
+      "text": "Trống đánh xuôi, kèn thổi ngược",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "cham-biem",
+        "triet-ly-cuoc-song"
+      ],
+      "keywords": [
+        "trống",
+        "đánh",
+        "xuôi",
+        "kèn",
+        "thổi",
+        "bất đồng"
+      ],
+      "meaning": "Miêu tả cảnh làm việc thiếu thống nhất, mỗi người hành động hoặc phát ngôn một kiểu trái ngược làm hỏng việc chung.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "trong danh xuoi ken thoi nguoc"
+    },
+    {
+      "id": "799008c6-e82d-5471-ae36-7109878a41e8",
+      "text": "Vẽ đường cho hươu chạy",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "cham-biem",
+        "ung-xu"
+      ],
+      "keywords": [
+        "vẽ",
+        "đường",
+        "hươu",
+        "chạy",
+        "tiếp tay"
+      ],
+      "meaning": "Chỉ hành động vô tình hay cố ý bày mưu, chỉ dẫn cách làm sai trái khiến người khác càng có cớ vi phạm dễ dàng hơn.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "ve duong cho huou chay"
+    },
+    {
+      "id": "af34bd24-91c6-5c13-b86a-fa528ef513a3",
+      "text": "Vắt cổ chày ra nước",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "cham-biem"
+      ],
+      "keywords": [
+        "vắt",
+        "cổ",
+        "chày",
+        "nước",
+        "keo kiệt"
+      ],
+      "meaning": "Châm biếm tính keo kiệt, bủn xỉn quá mức đến cả thứ khô khan không có gì cũng cố bòn rút cho bằng được.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "vat co chay ra nuoc"
+    },
+    {
+      "id": "00c397e5-0008-5a8a-9780-5adbd6cbe28c",
+      "text": "Rán sành ra mỡ",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "cham-biem"
+      ],
+      "keywords": [
+        "rán",
+        "sành",
+        "mỡ",
+        "ra",
+        "keo kiệt"
+      ],
+      "meaning": "Ví sự hà tiện quá đáng hoặc lối bóc lột tận xương tủy đến mức phi lý như đem mảnh sành đi rán lấy mỡ.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "ran sanh ra mo"
+    },
+    {
+      "id": "590dd194-903a-504e-afba-217076003a5d",
+      "text": "Miệng nam mô, bụng một bồ dao găm",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "cham-biem",
+        "ung-xu"
+      ],
+      "keywords": [
+        "miệng",
+        "nam",
+        "mô",
+        "bụng",
+        "bồ",
+        "đạo đức giả"
+      ],
+      "meaning": "Lên án kẻ đạo đức giả, ngoài miệng luôn nói lời hiền lành thiện tâm nhưng bên trong chất chứa đầy mưu mô hiểm độc.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "mieng nam mo bung mot bo dao gam"
+    },
+    {
+      "id": "9813d2aa-efa5-5b7d-ab7e-d1e1225410ac",
+      "text": "Ngậm máu phun người",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "cham-biem",
+        "dao-ly"
+      ],
+      "keywords": [
+        "ngậm",
+        "máu",
+        "phun",
+        "người",
+        "vu khống"
+      ],
+      "meaning": "Phê phán hành vi vu khống, bịa đặt trắng trợn và ác ý nhằm bôi nhọ danh dự của người lương thiện.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "ngam mau phun nguoi"
+    },
+    {
+      "id": "8c3fc257-48e8-529e-bc38-865f5ba45310",
+      "text": "Lòng lang dạ thú",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "dao-ly",
+        "cham-biem"
+      ],
+      "keywords": [
+        "lòng",
+        "lang",
+        "dạ",
+        "thú",
+        "độc ác"
+      ],
+      "meaning": "Chỉ bản chất độc ác, tàn nhẫn, vô nhân tính không còn tình người của kẻ xấu.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "long lang da thu"
+    },
+    {
+      "id": "21b51208-adaf-5a34-85ec-c7ab3201e0f7",
+      "text": "Bình chân như vại",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "cham-biem",
+        "triet-ly-cuoc-song"
+      ],
+      "keywords": [
+        "bình",
+        "chân",
+        "vại",
+        "như",
+        "thờ ơ"
+      ],
+      "meaning": "Chỉ thái độ thản nhiên, thờ ơ đến mức lì lợm, không chút lo lắng hay động lòng ngay cả khi việc cấp bách xảy ra ngay trước mắt.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "binh chan nhu vai"
+    },
+    {
+      "id": "438d2372-26ba-52fa-9c13-b6df7f47d876",
+      "text": "Tai bay vạ gió",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "triet-ly-cuoc-song"
+      ],
+      "keywords": [
+        "tai",
+        "bay",
+        "vạ",
+        "gió",
+        "xui xẻo"
+      ],
+      "meaning": "Chỉ những tai họa bất ngờ từ đâu ập xuống khiến người vô tội tự dưng bị vướng vào phiền toái hay tổn thất.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "tai bay va gio"
+    },
+    {
+      "id": "3a07e15e-3926-54e9-9d59-d01500611ee0",
+      "text": "Tiền mất tật mang",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "triet-ly-cuoc-song"
+      ],
+      "keywords": [
+        "tiền",
+        "mất",
+        "tật",
+        "mang",
+        "thiệt hại"
+      ],
+      "meaning": "Cảnh ngộ éo le vừa bị tốn kém tiền bạc của cải mà kết quả lại chẳng thu được gì, thậm chí còn chuốc thêm bệnh tật hay rắc rối.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "tien mat tat mang"
+    },
+    {
+      "id": "87e56d2e-0451-5e5a-b07c-505a6c4c35ef",
+      "text": "Tam sao thất bản",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "triet-ly-cuoc-song",
+        "ung-xu"
+      ],
+      "keywords": [
+        "tam",
+        "thất",
+        "bản",
+        "sao",
+        "tam sao"
+      ],
+      "meaning": "Chỉ sự việc, thông tin qua nhiều lần truyền miệng hoặc sao chép lại dần bị sai lệch, biến dạng khác hẳn bản gốc ban đầu.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "tam sao that ban"
+    },
+    {
+      "id": "4cee122e-261d-543f-8654-b8d1ae101acd",
+      "text": "Tâm đầu ý hợp",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "tinh-yeu",
+        "ban-be-thay-tro"
+      ],
+      "keywords": [
+        "tâm",
+        "đầu",
+        "hợp",
+        "ý",
+        "tri kỷ"
+      ],
+      "meaning": "Chỉ sự đồng điệu, ăn ý và thấu hiểu sâu sắc về suy nghĩ, tình cảm giữa đôi lứa hoặc những người bạn tri kỷ.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "tam dau y hop"
+    },
+    {
+      "id": "eca3f691-20cb-54b8-9cb9-b88270fdf228",
+      "text": "Mưa dầm thấm lâu",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "hoc-tap",
+        "tinh-yeu",
+        "triet-ly-cuoc-song"
+      ],
+      "keywords": [
+        "mưa",
+        "dầm",
+        "thấm",
+        "lâu",
+        "kiên trì"
+      ],
+      "meaning": "Khuyên sự kiên trì tác động từng chút một liên tục theo thời gian, tuy chậm rãi nhưng đem lại chuyển biến sâu sắc và bền vững.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "mua dam tham lau"
+    },
+    {
+      "id": "95819dec-abee-5409-9b7e-216bd8e400df",
+      "text": "Nằm gai nếm mật",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "lich-su-danh-nhan",
+        "dao-ly"
+      ],
+      "keywords": [
+        "nằm",
+        "gai",
+        "nếm",
+        "mật",
+        "gian khổ"
+      ],
+      "meaning": "Ca ngợi ý chí kiên cường chịu đựng gian khổ âm thầm rèn luyện lâu dài để chờ ngày phục thù hay hoàn thành đại nghiệp.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "nam gai nem mat"
+    },
+    {
+      "id": "0d0bd857-66a3-506b-9335-d3c3ff1d62c3",
+      "text": "Vào sinh ra tử",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "lich-su-danh-nhan",
+        "ban-be-thay-tro"
+      ],
+      "keywords": [
+        "sinh",
+        "tử",
+        "vào",
+        "ra",
+        "sinh tử"
+      ],
+      "meaning": "Nói về quá trình từng trải qua muôn vàn hiểm nguy cận kề cái chết cùng nhau nơi chiến trận hay hoạn nạn.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "vao sinh ra tu"
+    },
+    {
+      "id": "77de3f75-af1a-5d0a-8126-1442d98841d7",
+      "text": "Gậy ông đập lưng ông",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "cham-biem",
+        "triet-ly-cuoc-song"
+      ],
+      "keywords": [
+        "gậy",
+        "đập",
+        "lưng",
+        "ông",
+        "tự hại"
+      ],
+      "meaning": "Chỉ tình huống kẻ bày mưu tính kế hại người khác rốt cuộc lại bị chính mưu mẹo hoặc công cụ của mình làm hại ngược lại.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "gay ong dap lung ong"
+    },
+    {
+      "id": "0c9ee5de-e869-54d5-8e1c-7f60f79c6bfe",
+      "text": "Xanh vỏ đỏ lòng",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "triet-ly-cuoc-song",
+        "ung-xu"
+      ],
+      "keywords": [
+        "xanh",
+        "vỏ",
+        "đỏ",
+        "lòng",
+        "tấm lòng"
+      ],
+      "meaning": "Ví người bên ngoài tưởng như lạnh lùng, thô mộc hoặc khác biệt nhưng bên trong lại mang tấm lòng son sắt, nhiệt thành; đôi khi cũng dùng chỉ sự trái ngược trong ngoài.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "xanh vo do long"
+    },
+    {
+      "id": "8e9b2b64-2852-573b-8a61-24c72077e77b",
+      "text": "Tìm kim đáy bể",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "triet-ly-cuoc-song"
+      ],
+      "keywords": [
+        "tìm",
+        "kim",
+        "đáy",
+        "bể",
+        "khó khăn"
+      ],
+      "meaning": "Ví công việc tìm kiếm vô cùng khó khăn, mong manh và tốn công vô ích giữa không gian mênh mông không chút manh mối.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "tim kim day be"
+    },
+    {
+      "id": "e38dd364-67ce-5aa6-a7c3-90054566f6a3",
+      "text": "Thấp cổ bé họng",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "triet-ly-cuoc-song"
+      ],
+      "keywords": [
+        "thấp",
+        "cổ",
+        "bé",
+        "họng",
+        "thiệt thòi"
+      ],
+      "meaning": "Chỉ thân phận người dân nghèo hèn, địa vị thấp kém nên tiếng nói không có trọng lượng, dễ chịu cảnh thiệt thòi oan ức.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "thap co be hong"
+    },
+    {
+      "id": "b8e0acd9-1948-5f72-834c-afa81aa0f579",
+      "text": "Thêm dầu vào lửa",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "ung-xu",
+        "cham-biem"
+      ],
+      "keywords": [
+        "thêm",
+        "dầu",
+        "lửa",
+        "vào",
+        "kích động"
+      ],
+      "meaning": "Chỉ hành động hoặc lời nói thiếu khéo léo lại càng kích động khiến mâu thuẫn, cơn giận đang căng thẳng bùng phát dữ dội hơn.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "them dau vao lua"
+    },
+    {
+      "id": "8f475ea2-461f-5c67-82c4-9d6c0c1bd3e7",
+      "text": "Cơm lành canh ngọt",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "gia-dinh"
+      ],
+      "keywords": [
+        "cơm",
+        "lành",
+        "canh",
+        "ngọt",
+        "hòa thuận"
+      ],
+      "meaning": "Hình ảnh biểu trưng cho cuộc sống gia đình đầm ấm, thuận hòa, vợ chồng con cái yêu thương nhường nhịn nhau.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "com lanh canh ngot"
+    },
+    {
+      "id": "2dc48ec4-f7a3-503f-af77-bfc8c5bce35e",
+      "text": "Tối lửa tắt đèn",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "gia-dinh",
+        "ban-be-thay-tro"
+      ],
+      "keywords": [
+        "tối",
+        "lửa",
+        "tắt",
+        "đèn",
+        "tương trợ"
+      ],
+      "meaning": "Chỉ những lúc gặp hoạn nạn, khó khăn hay bệnh tật đột xuất rất cần có người thân, hàng xóm láng giềng bên cạnh tương trợ.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "toi lua tat den"
+    },
+    {
+      "id": "a6e3ed3f-ca6d-5a1d-a43d-8c3a76924782",
+      "text": "Ma cũ bắt nạt ma mới",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "cham-biem",
+        "ung-xu"
+      ],
+      "keywords": [
+        "ma",
+        "cũ",
+        "bắt",
+        "nạt",
+        "bắt nạt"
+      ],
+      "meaning": "Phê phán thói ỷ mình ở lâu quen việc để chèn ép, gây khó dễ cho người mới chân ướt chân ráo đến môi trường chung.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "ma cu bat nat ma moi"
+    },
+    {
+      "id": "1957a758-4f67-50dc-9f73-6e912bfae1cd",
+      "text": "Chó cắn áo rách",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "triet-ly-cuoc-song"
+      ],
+      "keywords": [
+        "chó",
+        "cắn",
+        "áo",
+        "rách",
+        "hoạn nạn"
+      ],
+      "meaning": "Cảnh ngộ trớ trêu khi người đã rơi vào bước đường cùng, khốn khó lại còn liên tiếp gặp thêm tai ương xui xẻo giáng xuống.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "cho can ao rach"
+    },
+    {
+      "id": "752533c7-9011-54b2-ae6f-3b662e56bf59",
+      "text": "Bụng làm dạ chịu",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "dao-ly",
+        "triet-ly-cuoc-song"
+      ],
+      "keywords": [
+        "bụng",
+        "dạ",
+        "chịu",
+        "làm",
+        "trách nhiệm"
+      ],
+      "meaning": "Khẳng định tinh thần tự giác chịu trách nhiệm về những việc do chính bản thân mình quyết định hay gây ra, không đổ lỗi cho ai.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "bung lam da chiu"
+    },
+    {
+      "id": "652ff51e-d030-53b0-a5ac-c5a43200ef0b",
+      "text": "Của ít lòng nhiều",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "ung-xu",
+        "dao-ly"
+      ],
+      "keywords": [
+        "ít",
+        "lòng",
+        "nhiều",
+        "của",
+        "chân thành"
+      ],
+      "meaning": "Cách nói khiêm nhường khi trao tặng món quà nhỏ bé giản dị nhưng chứa đựng trọn vẹn tấm lòng chân thành quý giá.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "cua it long nhieu"
+    },
+    {
+      "id": "204b50b2-7b8f-580e-ba90-83975667a147",
+      "text": "Ăn cơm nhà vác tù và hàng tổng",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "cham-biem",
+        "triet-ly-cuoc-song"
+      ],
+      "keywords": [
+        "ăn",
+        "cơm",
+        "nhà",
+        "vác",
+        "tù",
+        "bao đồng"
+      ],
+      "meaning": "Ví người tự bỏ tiền của công sức cá nhân ra gánh vác chuyện bao đồng của thiên hạ mà chẳng được lợi lộc hay ai ghi nhận.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "an com nha vac tu va hang tong"
+    },
+    {
+      "id": "be96ab42-ad09-574a-8f28-6e06b249a96c",
+      "text": "Chở củi về rừng",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "cham-biem",
+        "triet-ly-cuoc-song"
+      ],
+      "keywords": [
+        "chở",
+        "củi",
+        "rừng",
+        "về",
+        "thừa thãi"
+      ],
+      "meaning": "Ví việc làm thừa thãi, ngược đời, đem thứ vốn dư thừa sẵn có ở nơi đó để mang đến biếu tặng hay bổ sung thêm.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "cho cui ve rung"
+    },
+    {
+      "id": "0312431c-0ce0-59b4-9302-b350b02aff27",
+      "text": "Mua dây buộc mình",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "triet-ly-cuoc-song"
+      ],
+      "keywords": [
+        "mua",
+        "dây",
+        "buộc",
+        "mình",
+        "tự chuốc vạ"
+      ],
+      "meaning": "Tự bản thân gây ra rắc rối hoặc ràng buộc vô lý để rồi chính mình bị trói chặt, khổ sở về sau.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "mua day buoc minh"
+    },
+    {
+      "id": "b3079da4-2407-5035-aab3-38912a54ff88",
+      "text": "Ngư ông đắc lợi",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "triet-ly-cuoc-song"
+      ],
+      "keywords": [
+        "ngư",
+        "đắc",
+        "lợi",
+        "ông",
+        "hưởng lợi"
+      ],
+      "meaning": "Ví cảnh hai bên tranh giành đấu đá làm suy yếu nhau để rồi kẻ thứ ba đứng ngoài nghiễm nhiên hưởng trọn thành quả.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "ngu ong dac loi"
+    },
+    {
+      "id": "b23164d0-50cd-518a-a7d3-77163c660015",
+      "text": "Chờ được vạ thì má đã sưng",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "triet-ly-cuoc-song",
+        "cham-biem"
+      ],
+      "keywords": [
+        "chờ",
+        "vạ",
+        "má",
+        "sưng",
+        "chậm trễ"
+      ],
+      "meaning": "Châm biếm sự giải quyết công việc hay kiện tụng quá rườm rà chậm trễ; đến lúc phân xử xong thì người bị hại đã gánh đủ thiệt hại rồi.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "cho duoc va thi ma da sung"
+    },
+    {
+      "id": "5b8eacb8-aab5-59b3-8898-a544374cf939",
+      "text": "Ném đá giấu tay",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "cham-biem",
+        "ung-xu"
+      ],
+      "keywords": [
+        "ném",
+        "đá",
+        "giấu",
+        "tay",
+        "âm mưu"
+      ],
+      "meaning": "Phê phán hành vi hèn hạ ngấm ngầm hãm hại, gây rối cho người khác rồi giả vờ vô can chối bỏ trách nhiệm.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "nem da giau tay"
+    },
+    {
+      "id": "ab28d4bd-f9c7-5758-8900-94c69eb2cc1b",
+      "text": "Bới lông tìm vết",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "cham-biem",
+        "ung-xu"
+      ],
+      "keywords": [
+        "bới",
+        "lông",
+        "tìm",
+        "vết",
+        "bắt bẻ"
+      ],
+      "meaning": "Phê phán thói săm soi tiểu tiết, cố tình vạch ra lỗi nhỏ nhặt của người khác để bắt bẻ, gây khó dễ.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "boi long tim vet"
+    },
+    {
+      "id": "fec064e7-b934-5ddb-8cbf-a690424b27bb",
+      "text": "Vạch lá tìm sâu",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "cham-biem",
+        "ung-xu"
+      ],
+      "keywords": [
+        "vạch",
+        "lá",
+        "tìm",
+        "sâu",
+        "soi xét"
+      ],
+      "meaning": "Chỉ hành động tỉ mỉ soi xét, dò tìm sai sót nhỏ nhất ẩn giấu bên trong; mang nghĩa vừa là cảnh giác kỹ lưỡng vừa là bới móc khuyết điểm.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "vach la tim sau"
+    },
+    {
+      "id": "1734c6bb-eda2-5341-9166-ab226cae5160",
+      "text": "Mắt thấy tai nghe",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "triet-ly-cuoc-song"
+      ],
+      "keywords": [
+        "mắt",
+        "thấy",
+        "tai",
+        "nghe",
+        "xác thực"
+      ],
+      "meaning": "Khẳng định tính xác thực khách quan vì chính bản thân đã trực tiếp chứng kiến và nghe thấy rõ ràng tận nơi.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "mat thay tai nghe"
+    },
+    {
+      "id": "35b785dd-7f4b-5aaf-8a9d-16868d73ac84",
+      "text": "Chưa đỗ ông nghè đã đe hàng tổng",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "cham-biem",
+        "ung-xu"
+      ],
+      "keywords": [
+        "chưa",
+        "đỗ",
+        "nghè",
+        "đe",
+        "hàng",
+        "kiêu ngạo"
+      ],
+      "meaning": "Chế giễu kẻ mới đạt chút thành tựu nhỏ hoặc chưa làm nên trò trống gì đã vội huênh hoang, ra oai hách dịch với mọi người.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "chua do ong nghe da de hang tong"
+    },
+    {
+      "id": "05c317b8-01c2-5dc7-9672-0715af079246",
+      "text": "Múa rìu qua mắt thợ",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "cham-biem",
+        "hoc-tap"
+      ],
+      "keywords": [
+        "múa",
+        "rìu",
+        "qua",
+        "mắt",
+        "thợ",
+        "khoe khoang"
+      ],
+      "meaning": "Châm biếm kẻ hiểu biết non nớt mà lại khoe khoang tài lẻ ngay trước mặt bậc chuyên môn cao tay trong nghề.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "mua riu qua mat tho"
+    },
+    {
+      "id": "bf2a7b5d-b966-5e27-aa49-e89e16658200",
+      "text": "Còn nước còn tát",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "lao-dong",
+        "triet-ly-cuoc-song"
+      ],
+      "keywords": [
+        "nước",
+        "tát",
+        "còn",
+        "hy vọng"
+      ],
+      "meaning": "Thể hiện tinh thần lạc quan, nỗ lực cứu vãn công việc đến giây phút cuối cùng khi vẫn còn chút hy vọng dù nhỏ nhoi.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "con nuoc con tat"
+    },
+    {
+      "id": "2ca8a298-741f-5a41-bb8f-4cd884febd22",
+      "text": "Lên thác xuống ghềnh",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "triet-ly-cuoc-song",
+        "lao-dong"
+      ],
+      "keywords": [
+        "thác",
+        "ghềnh",
+        "lên",
+        "xuống",
+        "gian truân"
+      ],
+      "meaning": "Ví hành trình cuộc đời nhiều gian nan trắc trở, bươn chải vất vả qua bao sóng gió thăng trầm.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "len thac xuong ghenh"
+    },
+    {
+      "id": "8d52ff67-fa21-5522-8a29-f48615357d25",
+      "text": "Đồng cam cộng khổ",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "ban-be-thay-tro",
+        "gia-dinh"
+      ],
+      "keywords": [
+        "đồng",
+        "cam",
+        "cộng",
+        "khổ",
+        "gắn bó"
+      ],
+      "meaning": "Chỉ tình nghĩa gắn bó son sắt, cùng nhau sẻ chia cả lúc ngọt bùi sung sướng lẫn khi cay đắng gian nan.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "dong cam cong kho"
+    },
+    {
+      "id": "b4cc9cee-872b-5ee3-838c-be23b4c58325",
+      "text": "Chung lưng đấu cật",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "lao-dong",
+        "ban-be-thay-tro"
+      ],
+      "keywords": [
+        "chung",
+        "lưng",
+        "đấu",
+        "cật",
+        "đoàn kết"
+      ],
+      "meaning": "Chỉ sự đoàn kết đồng tâm hiệp lực, cùng gánh vác công việc nặng nhọc để vượt qua thử thách.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "chung lung dau cat"
+    },
+    {
+      "id": "85dc7101-29b2-5e26-af3b-e8a562b1b912",
+      "text": "Kề vai sát cánh",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "ban-be-thay-tro",
+        "dao-ly"
+      ],
+      "keywords": [
+        "kề",
+        "vai",
+        "sát",
+        "cánh",
+        "đồng hành"
+      ],
+      "meaning": "Thể hiện tinh thần gắn kết mật thiết, luôn đồng hành bên nhau hỗ trợ trong công việc cũng như cuộc sống.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "ke vai sat canh"
+    },
+    {
+      "id": "2420eedc-6fc1-5d11-bea7-6d41a77575f4",
+      "text": "Giấu đầu hở đuôi",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "cham-biem"
+      ],
+      "keywords": [
+        "giấu",
+        "đầu",
+        "hở",
+        "đuôi",
+        "sơ hở"
+      ],
+      "meaning": "Chỉ cách che đậy vụng về, lấp liếm chỗ này lại để lộ sơ hở ở chỗ khác khiến sự thật vẫn bị phát giác.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "giau dau ho duoi"
+    },
+    {
+      "id": "8be64108-142e-568c-be4f-25cee1f89cc9",
+      "text": "Trăm dâu đổ đầu tằm",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "triet-ly-cuoc-song"
+      ],
+      "keywords": [
+        "trăm",
+        "dâu",
+        "đổ",
+        "đầu",
+        "tằm",
+        "gánh vác"
+      ],
+      "meaning": "Ví tình cảnh mọi trách nhiệm, tội lỗi hay gánh nặng từ khắp nơi đều dồn hết lên vai một người phải gánh chịu.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "tram dau do dau tam"
+    },
+    {
+      "id": "97883c98-4e26-5025-9d10-c398123c6e1c",
+      "text": "Có mới nới cũ",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "cham-biem",
+        "tinh-yeu",
+        "dao-ly"
+      ],
+      "keywords": [
+        "nới",
+        "cũ",
+        "có",
+        "mới",
+        "bạc bẽo"
+      ],
+      "meaning": "Phê phán thói bạc bẽo thay lòng đổi dạ, hễ có điều mới mẻ hấp dẫn hơn liền quên phụ tình nghĩa cũ.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "co moi noi cu"
+    },
+    {
+      "id": "b2898d5f-3b38-51e2-a75f-c07eb7c76be0",
+      "text": "Mâm cao cỗ đầy",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "am-thuc-phong-tuc"
+      ],
+      "keywords": [
+        "mâm",
+        "cao",
+        "cỗ",
+        "đầy",
+        "tiệc tùng"
+      ],
+      "meaning": "Miêu tả bữa tiệc tùng linh đình, thịnh soạn với nhiều món ăn sang trọng bày biện đầy đặn trong dịp lễ giỗ hay đãi khách.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "mam cao co day"
+    },
+    {
+      "id": "12e70f7d-5210-5171-bd5f-ab62cb9914a2",
+      "text": "Ăn không nên đọi, nói không nên lời",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "cham-biem",
+        "ung-xu"
+      ],
+      "keywords": [
+        "ăn",
+        "đọi",
+        "nói",
+        "lời",
+        "vụng về"
+      ],
+      "meaning": "Chỉ người vụng về, lúng túng chậm chạp hoặc còn non nớt cả trong sinh hoạt lẫn giao tiếp ứng xử.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "an khong nen doi noi khong nen loi"
+    },
+    {
+      "id": "19238ff0-9be5-5d45-a415-a0d32255a276",
+      "text": "Cười ra nước mắt",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "triet-ly-cuoc-song",
+        "cham-biem"
+      ],
+      "keywords": [
+        "cười",
+        "nước",
+        "mắt",
+        "ra",
+        "trớ trêu"
+      ],
+      "meaning": "Tâm trạng bi hài lẫn lộn trước nghịch cảnh trớ trêu: bề ngoài bật cười nhưng trong lòng lại ngậm ngùi xót xa.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "cuoi ra nuoc mat"
+    },
+    {
+      "id": "40bdc32d-33db-5d2d-9353-000f45a0b916",
+      "text": "Dở khóc dở cười",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "triet-ly-cuoc-song"
+      ],
+      "keywords": [
+        "dở",
+        "khóc",
+        "cười",
+        "éo le"
+      ],
+      "meaning": "Tình huống éo le lúng túng không biết nên vui hay buồn, chỉ biết ngậm ngùi chấp nhận thực tại trớ trêu.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "do khoc do cuoi"
+    },
+    {
+      "id": "a38dafa7-33e4-5041-9549-eca57131bcdc",
+      "text": "Tốt mã giẻ cùi",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "cham-biem"
+      ],
+      "keywords": [
+        "tốt",
+        "mã",
+        "giẻ",
+        "cùi",
+        "bề ngoài"
+      ],
+      "meaning": "Ví người hay vật chỉ có vẻ hào nhoáng đẹp đẽ bên ngoài để che đậy bản chất tầm thường, kém cỏi bên trong.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "tot ma gie cui"
+    },
+    {
+      "id": "00986c41-d41e-512b-a3cc-8ccc886f7f45",
+      "text": "Mười phân vẹn mười",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "tinh-yeu",
+        "dao-ly"
+      ],
+      "keywords": [
+        "phân",
+        "vẹn",
+        "mười",
+        "hoàn mỹ"
+      ],
+      "meaning": "Ngợi khen sự trọn vẹn, hoàn mỹ tuyệt đối về nhan sắc, đức hạnh hay chất lượng công việc.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "muoi phan ven muoi"
+    },
+    {
+      "id": "b46fbf85-0b98-53a3-9331-d9fb41a1a7b1",
+      "text": "Mặt dày mày dạn",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "cham-biem",
+        "ung-xu"
+      ],
+      "keywords": [
+        "mặt",
+        "dày",
+        "mày",
+        "dạn",
+        "trơ tráo"
+      ],
+      "meaning": "Phê phán người trơ tráo, liều lĩnh không còn biết xấu hổ hay ngại ngần trước lời chê trách của thiên hạ.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "mat day may dan"
+    },
+    {
+      "id": "7930d76d-e3aa-5f64-80d4-b650c663ea65",
+      "text": "Vào luồn ra cúi",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "cham-biem",
+        "dao-ly"
+      ],
+      "keywords": [
+        "luồn",
+        "cúi",
+        "vào",
+        "ra",
+        "luồn cúi"
+      ],
+      "meaning": "Phê phán lối sống luồn lách, khúm núm nịnh bợ kẻ quyền thế để mưu cầu lợi ích riêng, đánh mất tự trọng.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "vao luon ra cui"
+    },
+    {
+      "id": "0881d13b-6804-58a4-ba7b-43603012441a",
+      "text": "Ăn chắc mặc bền",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "lao-dong",
+        "triet-ly-cuoc-song"
+      ],
+      "keywords": [
+        "ăn",
+        "chắc",
+        "mặc",
+        "bền",
+        "thực tế"
+      ],
+      "meaning": "Quan niệm sống thực tế, đề cao giá trị thiết thực, lâu bền và chắc chắn hơn là chạy theo hình thức hào nhoáng nhất thời.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Từ điển Thành ngữ và Tục ngữ Việt Nam",
+      "sourceURL": "https://vi.wikiquote.org/wiki/Th%C3%A0nh_ng%E1%BB%AF_Vi%E1%BB%87t_Nam",
+      "license": "CC BY-SA 4.0",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "an chac mac ben"
     }
   ]
 }

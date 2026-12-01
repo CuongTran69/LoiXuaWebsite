@@ -93,20 +93,20 @@ describe('Duel parity with CaDaoCore DuelTests', () => {
     expect(questions.map((q) => q.correctIndex)).toEqual([1, 1, 0, 0, 3, 2, 2, 0, 3, 2, 2, 3]);
   });
 
-  it('matches bundled dataset 2026.11.7 seed 20261118 pinned questions', () => {
-    expect(sayingsFile.datasetVersion).toBe('2026.11.7');
+  it('matches bundled dataset 2026.11.9 seed 20261118 pinned questions', () => {
+    expect(sayingsFile.datasetVersion).toBe('2026.11.9');
     const questions = duelQuestions(sayingsFile.sayings as Saying[], 20_261_118);
     expect(questions.length).toBe(20);
     expect(questions.slice(0, 5).map((q) => q.sayingID)).toEqual([
-      'de478faa-25f5-4280-a5ed-2519eb65bb7c',
-      '12c41269-98e7-43c3-b8d2-fc6c707eae61',
-      'aebbcc5d-5824-48e8-9bf2-cba08a6e3a0f',
-      '312a933a-b709-411f-86f5-f1f93f94a5d6',
-      'c8a7dfbb-3842-4c7f-bf42-6ebecb82cd5c',
+      'dd177652-62eb-4c51-bc06-b3c68347a83e',
+      '0f121ef7-da5e-4eeb-8e8d-6bdfa87d86eb',
+      'adf7b58d-c580-4cbf-b5c9-45dcbadd2fc0',
+      '2e74bad7-2ab0-4c96-9521-bb49c52ce3dd',
+      'c71f681b-a3ce-4da8-8ed0-7970a10ee02b',
     ]);
-    expect(questions[questions.length - 1]?.sayingID).toBe('ad9fc5fd-6871-4db9-93d4-323df1aea184');
+    expect(questions[questions.length - 1]?.sayingID).toBe('aba22e52-2b8a-4a7f-a2b5-f8e221a4524c');
     expect(questions.map((q) => q.correctIndex)).toEqual([
-      1, 0, 0, 3, 0, 3, 0, 2, 0, 2, 3, 2, 0, 1, 1, 1, 3, 0, 3, 2,
+      3, 3, 3, 0, 3, 3, 0, 0, 3, 3, 0, 0, 2, 0, 0, 0, 1, 2, 3, 0,
     ]);
   });
 
