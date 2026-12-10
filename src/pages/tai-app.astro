@@ -3,7 +3,8 @@
  * One install link for every platform: /tai-app?ct=<channel>.
  * Invites shared from the iOS and Android apps point here, so an iPhone user who gets a link from an Android
  * friend (and the other way round) still lands in the right store. `ct` keeps the App Store campaign and is sent
- * to Google Play as the install referrer.
+ * to Google Play as the install referrer (`utm_source=loixua&utm_medium=<channel>`, as the Android app
+ * has always sent).
  */
 import BaseLayout from '@/layouts/BaseLayout.astro';
 
@@ -26,7 +27,7 @@ const PLAY_PACKAGE = 'com.cuongtran.loixua';
         'https://apps.apple.com/app/apple-store/id' + APP_STORE_ID + '?pt=' + APP_STORE_PROVIDER + '&ct=' + ct + '&mt=8';
       var android =
         'https://play.google.com/store/apps/details?id=' + PLAY_PACKAGE +
-        '&referrer=' + encodeURIComponent('utm_source=' + ct + '&utm_medium=invite');
+        '&referrer=' + encodeURIComponent('utm_source=loixua&utm_medium=' + ct);
       window.__loixuaStoreLinks = { ios: ios, android: android };
       var ua = navigator.userAgent || '';
       var isIOS = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
