@@ -1,0 +1,80 @@
+---
+/**
+ * One install link for every platform: /tai-app?ct=<channel>.
+ * Invites shared from the iOS and Android apps point here, so an iPhone user who gets a link from an Android
+ * friend (and the other way round) still lands in the right store. `ct` keeps the App Store campaign and is sent
+ * to Google Play as the install referrer.
+ */
+import BaseLayout from '@/layouts/BaseLayout.astro';
+
+const APP_STORE_ID = '6820905528';
+const APP_STORE_PROVIDER = '128454365';
+const PLAY_PACKAGE = 'com.cuongtran.loixua';
+---
+
+<BaseLayout
+  title="Tải ứng dụng Lời Xưa"
+  description="Tải Lời Xưa cho iPhone hoặc Android: ca dao, tục ngữ, thành ngữ có giải nghĩa, nghe giọng đọc, đố vui và đấu nối vế. Không quảng cáo."
+  canonicalPath="/tai-app"
+  noindex
+>
+  <script is:inline define:vars={{ APP_STORE_ID, APP_STORE_PROVIDER, PLAY_PACKAGE }}>
+    (function () {
+      var raw = new URLSearchParams(location.search).get('ct') || 'web';
+      var ct = /^[a-z0-9_-]{1,40}$/i.test(raw) ? raw.toLowerCase() : 'web';
+      var ios =
+        'https://apps.apple.com/app/apple-store/id' + APP_STORE_ID + '?pt=' + APP_STORE_PROVIDER + '&ct=' + ct + '&mt=8';
+      var android =
+        'https://play.google.com/store/apps/details?id=' + PLAY_PACKAGE +
+        '&referrer=' + encodeURIComponent('utm_source=' + ct + '&utm_medium=invite');
+      window.__loixuaStoreLinks = { ios: ios, android: android };
+      var ua = navigator.userAgent || '';
+      var isIOS = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+      var isAndroid = /Android/.test(ua);
+      if (isIOS) location.replace(ios);
+      else if (isAndroid) location.replace(android);
+    })();
+  </script>
+
+  <section class="cdv-surface max-w-xl mx-auto p-8 text-center space-y-5">
+    <img src="/icons/app-icon.png" alt="Biểu tượng ứng dụng Lời Xưa" width="88" height="88" class="rounded-3xl mx-auto shadow-sm" />
+    <div class="space-y-2">
+      <h1 class="text-2xl font-bold m-0" style="font-family: var(--cdv-poem-font);">Lời Xưa trên điện thoại</h1>
+      <p class="m-0 cdv-prose" style="color: var(--cdv-text-secondary);">
+        Đọc ca dao mỗi ngày, nghe giọng đọc, đố vui và đấu nối vế cùng bạn bè. Không quảng cáo.
+      </p>
+    </div>
+    <div class="flex flex-col sm:flex-row gap-3 justify-center">
+      <a
+        id="tai-app-ios"
+        href={`https://apps.apple.com/app/apple-store/id${APP_STORE_ID}?pt=${APP_STORE_PROVIDER}&ct=web&mt=8`}
+        data-track-app-click="ios"
+        class="cdv-btn-primary justify-center"
+      >
+        Tải trên App Store
+      </a>
+      <a
+        id="tai-app-android"
+        href={`https://play.google.com/store/apps/details?id=${PLAY_PACKAGE}`}
+        data-track-app-click="android"
+        class="cdv-btn-secondary justify-center"
+      >
+        Tải trên Google Play
+      </a>
+    </div>
+    <p class="text-sm m-0">
+      <a href="/" class="underline" style="color: var(--cdv-cinnabar-text);">Hoặc đọc ngay trên web</a>
+    </p>
+  </section>
+
+  <script is:inline>
+    (function () {
+      var links = window.__loixuaStoreLinks;
+      if (!links) return;
+      var ios = document.getElementById('tai-app-ios');
+      var android = document.getElementById('tai-app-android');
+      if (ios) ios.setAttribute('href', links.ios);
+      if (android) android.setAttribute('href', links.android);
+    })();
+  </script>
+</BaseLayout>

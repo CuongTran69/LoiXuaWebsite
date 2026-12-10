@@ -1,11 +1,12 @@
 ---
+import datasetMeta from '@/data/dataset_meta.json';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import SearchApp from '@/components/SearchApp';
 ---
 
 <BaseLayout
   title="Tìm kiếm Ca dao, Tục ngữ & Thành ngữ | Lời Xưa"
-  description="Tìm kiếm thông minh không dấu, gõ sai hoặc theo ý nghĩa trong kho 949+ ca dao, tục ngữ, thành ngữ Việt Nam."
+  description={`Tìm kiếm thông minh không dấu, gõ sai hoặc theo ý nghĩa trong kho ${datasetMeta.countLabel} câu ca dao, tục ngữ, thành ngữ Việt Nam.`}
   canonicalPath="/tim-kiem"
 >
   <SearchApp client:load />

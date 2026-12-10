@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "datasetVersion": "2026.11.9",
-  "generatedAt": "2026-12-01T01:33:53Z",
-  "count": 1078,
+  "datasetVersion": "2026.12.1",
+  "generatedAt": "2026-12-10T10:41:43Z",
+  "count": 1129,
   "sayings": [
     {
       "id": "97adb09a-d350-4906-a62b-d2769293cebc",
@@ -31122,6 +31122,1443 @@
       "dailyEligible": true,
       "variantGroupId": null,
       "normalizedText": "an chac mac ben"
+    },
+    {
+      "id": "42210bac-5a65-55e3-be09-6b1109cc15d7",
+      "text": "Ăn có nơi, chơi có chốn",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "dao-ly",
+        "ung-xu"
+      ],
+      "keywords": [
+        "ăn",
+        "có",
+        "nơi",
+        "chơi",
+        "chốn"
+      ],
+      "meaning": "Khuyên sống nề nếp, đàng hoàng: ăn uống, vui chơi đều phải ở chỗ tử tế, rõ ràng, không buông thả hay la cà nơi không lành mạnh.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Ca dao tục ngữ Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "an co noi choi co chon"
+    },
+    {
+      "id": "53eafd72-6143-57d8-9cce-465e3453b46b",
+      "text": "Chọn mặt gửi vàng",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "ung-xu",
+        "triet-ly-cuoc-song"
+      ],
+      "keywords": [
+        "chọn",
+        "mặt",
+        "gửi",
+        "vàng"
+      ],
+      "meaning": "Giao việc hệ trọng hay tài sản quý phải chọn đúng người đáng tin cậy, cân nhắc kỹ trước khi phó thác.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Ca dao tục ngữ Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "chon mat gui vang"
+    },
+    {
+      "id": "b7f51de2-d59f-54c6-9f97-958b0aaf6614",
+      "text": "Cẩn tắc vô áy náy",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "triet-ly-cuoc-song",
+        "ung-xu"
+      ],
+      "keywords": [
+        "cẩn",
+        "tắc",
+        "vô",
+        "áy",
+        "náy"
+      ],
+      "meaning": "Cẩn thận, chu đáo từ trước thì về sau không phải lo lắng hay ân hận; phòng xa bao giờ cũng hơn để mất rồi mới tiếc.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Ca dao tục ngữ Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "can tac vo ay nay"
+    },
+    {
+      "id": "af60acda-9107-526b-8e56-54160bee45e6",
+      "text": "Vẽ rắn thêm chân",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "cham-biem",
+        "triet-ly-cuoc-song"
+      ],
+      "keywords": [
+        "vẽ",
+        "rắn",
+        "thêm",
+        "chân"
+      ],
+      "meaning": "Làm thêm điều thừa thãi, không cần thiết khiến việc đang tốt hóa hỏng; như người thi vẽ rắn, vẽ xong còn thêm chân nên thành thua.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Ca dao tục ngữ Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "ve ran them chan"
+    },
+    {
+      "id": "5fdfd125-d9a2-57c1-8acc-48084f0ab136",
+      "text": "Thả mồi bắt bóng",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "triet-ly-cuoc-song",
+        "cham-biem"
+      ],
+      "keywords": [
+        "thả",
+        "mồi",
+        "bắt",
+        "bóng"
+      ],
+      "meaning": "Bỏ cái chắc chắn đang có trong tay để chạy theo thứ viển vông, hão huyền, rốt cuộc mất cả hai.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Ca dao tục ngữ Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "tha moi bat bong"
+    },
+    {
+      "id": "63aa9acc-e8e7-51fd-82ed-40996a56fb52",
+      "text": "Được voi đòi tiên",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "cham-biem",
+        "ung-xu"
+      ],
+      "keywords": [
+        "được",
+        "voi",
+        "đòi",
+        "tiên"
+      ],
+      "meaning": "Chê thói tham lam, được cái này lại đòi cái khác cao hơn, không bao giờ biết thế nào là đủ.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Ca dao tục ngữ Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "duoc voi doi tien"
+    },
+    {
+      "id": "588193d7-25d4-50fd-ab22-e9d110a93f4f",
+      "text": "Vắt chanh bỏ vỏ",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "cham-biem",
+        "ung-xu"
+      ],
+      "keywords": [
+        "vắt",
+        "chanh",
+        "bỏ",
+        "vỏ"
+      ],
+      "meaning": "Phê phán kẻ bạc bẽo, lợi dụng người khác cho đến khi hết giá trị thì phũ phàng bỏ rơi.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Ca dao tục ngữ Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "vat chanh bo vo"
+    },
+    {
+      "id": "86d994f3-0582-59a9-8d92-d2615026fbd5",
+      "text": "Nhàn cư vi bất thiện",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "dao-ly",
+        "lao-dong"
+      ],
+      "keywords": [
+        "nhàn",
+        "cư",
+        "vi",
+        "bất",
+        "thiện"
+      ],
+      "meaning": "Người ở không, rảnh rỗi quá lâu dễ sinh thói hư tật xấu, làm điều không hay; khuyên nên siêng năng, có việc để làm.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Ca dao tục ngữ Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "nhan cu vi bat thien"
+    },
+    {
+      "id": "2c303281-57f3-5539-9911-cb86c38f0a5a",
+      "text": "Lời nói gói vàng",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "ung-xu"
+      ],
+      "keywords": [
+        "lời",
+        "nói",
+        "gói",
+        "vàng"
+      ],
+      "meaning": "Lời nói khôn khéo, đúng lúc đúng chỗ quý như vàng; khuyên cân nhắc lời ăn tiếng nói vì nó có giá trị lớn.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Ca dao tục ngữ Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "loi noi goi vang"
+    },
+    {
+      "id": "ff85949c-89dc-5228-802d-542a6ddb747f",
+      "text": "Nói ngọt lọt đến xương",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "ung-xu"
+      ],
+      "keywords": [
+        "nói",
+        "ngọt",
+        "lọt",
+        "đến",
+        "xương"
+      ],
+      "meaning": "Lời lẽ mềm mỏng, dịu dàng dễ thuyết phục và cảm hóa người khác hơn là nặng lời, gay gắt.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Ca dao tục ngữ Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "noi ngot lot den xuong"
+    },
+    {
+      "id": "6c99176b-44b3-5ebc-809e-4b96252278c0",
+      "text": "Rượu vào lời ra",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "ung-xu",
+        "cham-biem"
+      ],
+      "keywords": [
+        "rượu",
+        "vào",
+        "lời",
+        "ra"
+      ],
+      "meaning": "Uống rượu say thì dễ nói nhiều, lỡ lời, để lộ cả điều cần giữ kín; khuyên biết chừng mực khi uống.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Ca dao tục ngữ Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "ruou vao loi ra"
+    },
+    {
+      "id": "97a263ea-0366-592c-ac79-c10a8360bf7c",
+      "text": "Đói ăn rau, đau uống thuốc",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "triet-ly-cuoc-song",
+        "am-thuc-phong-tuc"
+      ],
+      "keywords": [
+        "đói",
+        "ăn",
+        "rau",
+        "đau",
+        "uống"
+      ],
+      "meaning": "Lúc túng thiếu thì chấp nhận ăn uống đạm bạc, khi ốm đau thì phải chữa trị; sống thuận theo hoàn cảnh, liệu việc cho hợp lẽ.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": false,
+      "region": "toan-quoc",
+      "source": "Ca dao tục ngữ Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "doi an rau dau uong thuoc"
+    },
+    {
+      "id": "3e174a02-1ac3-5e79-bc14-739d83ed41b5",
+      "text": "Tháng Giêng là tháng ăn chơi\nTháng Hai trồng đậu, trồng khoai, trồng cà",
+      "type": "ca-dao",
+      "poeticForm": "luc-bat",
+      "categories": [
+        "am-thuc-phong-tuc",
+        "kinh-nghiem-nong-nghiep"
+      ],
+      "keywords": [
+        "tháng",
+        "giêng",
+        "là",
+        "ăn",
+        "chơi"
+      ],
+      "meaning": "Ghi lại nhịp sống nhà nông: tháng Giêng vui Tết, đi hội; sang tháng Hai đã bắt tay vào vụ trồng hoa màu để không lỡ thời vụ.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "bac-bo",
+      "source": "Ca dao dân gian Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "thang gieng la thang an choi thang hai trong dau trong khoai trong ca"
+    },
+    {
+      "id": "ec38d5e9-9be0-5091-8687-e827be715968",
+      "text": "Tháng Tám nắng rám trái bưởi",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "thoi-tiet",
+        "kinh-nghiem-nong-nghiep"
+      ],
+      "keywords": [
+        "tháng",
+        "tám",
+        "nắng",
+        "rám",
+        "trái"
+      ],
+      "meaning": "Nắng tháng Tám âm lịch tuy đã sang thu nhưng vẫn gắt, đủ làm sạm vỏ bưởi; kinh nghiệm quan sát thời tiết của nhà nông.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": false,
+      "region": "toan-quoc",
+      "source": "Ca dao tục ngữ Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "thang tam nang ram trai buoi"
+    },
+    {
+      "id": "82a766d9-57b0-55c8-b2bf-1ac2be7db77a",
+      "text": "Con trâu là đầu cơ nghiệp",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "kinh-nghiem-nong-nghiep",
+        "lao-dong"
+      ],
+      "keywords": [
+        "con",
+        "trâu",
+        "là",
+        "đầu",
+        "cơ"
+      ],
+      "meaning": "Với nhà nông xưa, con trâu là tài sản và sức kéo quý nhất, nền tảng để làm ăn, gây dựng cơ nghiệp.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Ca dao tục ngữ Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "con trau la dau co nghiep"
+    },
+    {
+      "id": "94389d05-390b-53ad-b6f7-458bc7c53c88",
+      "text": "Ngựa quen đường cũ",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "cham-biem",
+        "triet-ly-cuoc-song"
+      ],
+      "keywords": [
+        "ngựa",
+        "quen",
+        "đường",
+        "cũ"
+      ],
+      "meaning": "Chỉ người tưởng đã bỏ được thói xấu nhưng rồi lại quay về nếp cũ; thói quen xấu rất khó từ bỏ.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Ca dao tục ngữ Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "ngua quen duong cu"
+    },
+    {
+      "id": "5efc9085-8520-5dab-8cc9-4cdf592baf0a",
+      "text": "Treo đầu dê bán thịt chó",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "cham-biem"
+      ],
+      "keywords": [
+        "treo",
+        "đầu",
+        "dê",
+        "bán",
+        "thịt"
+      ],
+      "meaning": "Phê phán sự lừa lọc, quảng cáo một đằng bán một nẻo, bề ngoài tử tế nhưng bên trong gian dối.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Ca dao tục ngữ Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "treo dau de ban thit cho"
+    },
+    {
+      "id": "d464bade-f3f4-5b82-9608-4ba78e1ad93d",
+      "text": "Chó cậy gần nhà, gà cậy gần chuồng",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "cham-biem",
+        "ung-xu"
+      ],
+      "keywords": [
+        "chó",
+        "cậy",
+        "gần",
+        "nhà",
+        "gà"
+      ],
+      "meaning": "Chê kẻ ỷ mình ở chỗ quen thuộc, có chỗ dựa gần bên mà hống hách, bắt nạt người khác.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": false,
+      "region": "toan-quoc",
+      "source": "Ca dao tục ngữ Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "cho cay gan nha ga cay gan chuong"
+    },
+    {
+      "id": "1889499a-986b-57c6-8b1e-29a92c88044e",
+      "text": "Nước xa không cứu được lửa gần",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "triet-ly-cuoc-song",
+        "ung-xu"
+      ],
+      "keywords": [
+        "nước",
+        "xa",
+        "không",
+        "cứu",
+        "được"
+      ],
+      "meaning": "Sự giúp đỡ ở xa dù lớn cũng không kịp lúc nguy cấp; khi cần kíp phải trông vào người, vào cái ở gần mình.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Ca dao tục ngữ Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "nuoc xa khong cuu duoc lua gan"
+    },
+    {
+      "id": "df622057-b0a8-5e4b-afb9-a4102c063527",
+      "text": "Có tật giật mình",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "cham-biem"
+      ],
+      "keywords": [
+        "có",
+        "tật",
+        "giật",
+        "mình"
+      ],
+      "meaning": "Người làm điều sai trái hay chột dạ, lo sợ khi nghe nhắc đến chuyện có liên quan, nên dễ tự để lộ mình.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Ca dao tục ngữ Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "co tat giat minh"
+    },
+    {
+      "id": "0e6e1e6c-0d82-56d2-8823-bca873b813f7",
+      "text": "Lo bò trắng răng",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "cham-biem"
+      ],
+      "keywords": [
+        "lo",
+        "bò",
+        "trắng",
+        "răng"
+      ],
+      "meaning": "Lo những chuyện vu vơ, không đâu, chẳng bao giờ xảy ra; chê thói lo xa thái quá một cách vô ích.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Ca dao tục ngữ Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "lo bo trang rang"
+    },
+    {
+      "id": "9582eb09-3f95-59b2-acdc-d73842d3e81b",
+      "text": "Như cá gặp nước",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "triet-ly-cuoc-song"
+      ],
+      "keywords": [
+        "như",
+        "cá",
+        "gặp",
+        "nước"
+      ],
+      "meaning": "Ví người gặp được hoàn cảnh, môi trường thuận lợi, hợp ý nên thoải mái phát huy hết khả năng của mình.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Ca dao tục ngữ Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "nhu ca gap nuoc"
+    },
+    {
+      "id": "2d0afcf6-a058-584b-9c8b-fd52142afaf4",
+      "text": "Trèo cao ngã đau",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "triet-ly-cuoc-song",
+        "dao-ly"
+      ],
+      "keywords": [
+        "trèo",
+        "cao",
+        "ngã",
+        "đau"
+      ],
+      "meaning": "Ham địa vị, danh lợi vượt quá sức mình thì khi thất bại sẽ càng đau đớn, thiệt hại nặng nề.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Ca dao tục ngữ Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "treo cao nga dau"
+    },
+    {
+      "id": "4ad02e58-fee6-5b0c-93b4-e17c5b25edfc",
+      "text": "Không ai giàu ba họ, không ai khó ba đời",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "triet-ly-cuoc-song"
+      ],
+      "keywords": [
+        "không",
+        "ai",
+        "giàu",
+        "ba",
+        "họ"
+      ],
+      "meaning": "Giàu nghèo không cố định mãi; vận may rủi luôn xoay vần, nên người nghèo đừng nản chí, người giàu chớ kiêu căng.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Ca dao tục ngữ Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "khong ai giau ba ho khong ai kho ba doi"
+    },
+    {
+      "id": "68ecff8c-adc9-53b8-82f9-b8c2108b8e7d",
+      "text": "Cha nào con nấy",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "gia-dinh"
+      ],
+      "keywords": [
+        "cha",
+        "nào",
+        "con",
+        "nấy"
+      ],
+      "meaning": "Con cái thường giống cha mẹ về tính nết, cách sống; cha mẹ thế nào thì con cái dễ theo như thế ấy.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Ca dao tục ngữ Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "cha nao con nay"
+    },
+    {
+      "id": "d41e5a18-4628-5ef6-bb55-4198d68e90ff",
+      "text": "Của đi thay người",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "triet-ly-cuoc-song"
+      ],
+      "keywords": [
+        "của",
+        "đi",
+        "thay",
+        "người"
+      ],
+      "meaning": "Gặp tai nạn, rủi ro mà chỉ mất của còn người bình an thì nên tự an ủi, vì tính mạng quý hơn tiền bạc.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Ca dao tục ngữ Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "cua di thay nguoi"
+    },
+    {
+      "id": "e3e04ba6-ed66-5547-8baa-702ab0fd6c74",
+      "text": "Ăn ngay nói thẳng",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "dao-ly",
+        "ung-xu"
+      ],
+      "keywords": [
+        "ăn",
+        "ngay",
+        "nói",
+        "thẳng"
+      ],
+      "meaning": "Sống thật thà, ngay thẳng, nghĩ sao nói vậy, không gian dối hay quanh co.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Ca dao tục ngữ Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "an ngay noi thang"
+    },
+    {
+      "id": "872f22e1-fafb-5f46-aa8c-e726bc8f4f27",
+      "text": "Ăn mặn nói ngay hơn ăn chay nói dối",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "dao-ly"
+      ],
+      "keywords": [
+        "ăn",
+        "mặn",
+        "nói",
+        "ngay",
+        "hơn"
+      ],
+      "meaning": "Đề cao sự trung thực hơn hình thức bề ngoài: sống thật lòng quý hơn kẻ ra vẻ đạo đức mà trong lòng gian dối.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Ca dao tục ngữ Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "an man noi ngay hon an chay noi doi"
+    },
+    {
+      "id": "c3b7b5ec-47ac-5250-985c-d0ce71ae2ffe",
+      "text": "Hữu xạ tự nhiên hương",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "triet-ly-cuoc-song",
+        "dao-ly"
+      ],
+      "keywords": [
+        "hữu",
+        "xạ",
+        "tự",
+        "nhiên",
+        "hương"
+      ],
+      "meaning": "Có xạ hương thì tự khắc tỏa thơm; người có tài, có đức thật sự không cần khoe khoang, người khác vẫn tự biết đến.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Ca dao tục ngữ Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "huu xa tu nhien huong"
+    },
+    {
+      "id": "0a929afa-3fc8-569c-8481-81dbd980c4c3",
+      "text": "Tham bát bỏ mâm",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "cham-biem",
+        "triet-ly-cuoc-song"
+      ],
+      "keywords": [
+        "tham",
+        "bát",
+        "bỏ",
+        "mâm"
+      ],
+      "meaning": "Ham cái lợi nhỏ trước mắt mà để mất cái lợi lớn hơn; chê lối tính toán thiển cận.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": false,
+      "region": "toan-quoc",
+      "source": "Ca dao tục ngữ Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "tham bat bo mam"
+    },
+    {
+      "id": "cc9b8347-9c9a-56d6-8006-8ec2b6a3304a",
+      "text": "Rủ nhau đi cấy đi cày\nBây giờ khó nhọc, có ngày phong lưu\nTrên đồng cạn, dưới đồng sâu\nChồng cày, vợ cấy, con trâu đi bừa",
+      "type": "ca-dao",
+      "poeticForm": "luc-bat",
+      "categories": [
+        "lao-dong",
+        "kinh-nghiem-nong-nghiep",
+        "gia-dinh"
+      ],
+      "keywords": [
+        "rủ",
+        "nhau",
+        "đi",
+        "cấy",
+        "cày"
+      ],
+      "meaning": "Bức tranh lao động nhà nông chan hòa: vợ chồng cùng ra đồng, chịu khó nhọc hôm nay với niềm tin ngày mai đủ đầy, sung túc.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Ca dao dân gian Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "ru nhau di cay di cay bay gio kho nhoc co ngay phong luu tren dong can duoi dong sau chong cay vo cay con trau di bua"
+    },
+    {
+      "id": "483e6719-efd8-56e1-8b4d-110faae06bbb",
+      "text": "Ví dầu cầu ván đóng đinh\nCầu tre lắt lẻo gập ghềnh khó đi\nKhó đi mẹ dắt con đi\nCon đi trường học, mẹ đi trường đời",
+      "type": "ca-dao",
+      "poeticForm": "luc-bat",
+      "categories": [
+        "gia-dinh",
+        "hoc-tap"
+      ],
+      "keywords": [
+        "ví",
+        "dầu",
+        "cầu",
+        "ván",
+        "đóng"
+      ],
+      "meaning": "Lời ru miền Nam về tình mẹ: đường đời gập ghềnh, mẹ vẫn dắt con vượt qua, mong con được đến trường còn mẹ lặn lội nơi trường đời.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "nam-bo",
+      "source": "Ca dao dân gian Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "vi dau cau van dong dinh cau tre lat leo gap ghenh kho di kho di me dat con di con di truong hoc me di truong doi"
+    },
+    {
+      "id": "1c96f613-4a88-515c-aee7-2fab91fec0fd",
+      "text": "Người không học như ngọc không mài",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "hoc-tap"
+      ],
+      "keywords": [
+        "người",
+        "không",
+        "học",
+        "như",
+        "ngọc"
+      ],
+      "meaning": "Ngọc quý mà không mài giũa thì chẳng sáng; con người dù có tư chất mà không học tập, rèn luyện cũng không thành tài.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Ca dao tục ngữ Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "nguoi khong hoc nhu ngoc khong mai"
+    },
+    {
+      "id": "25bab4ae-68e4-5717-b59f-aaa7dc852c5f",
+      "text": "Chuột sa chĩnh gạo",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "cham-biem"
+      ],
+      "keywords": [
+        "chuột",
+        "sa",
+        "chĩnh",
+        "gạo"
+      ],
+      "meaning": "Ví người bỗng gặp được chỗ sung sướng, đầy đủ, thường nhờ may mắn hay nhờ dựa dẫm chứ không do công sức mình.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Ca dao tục ngữ Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "chuot sa chinh gao"
+    },
+    {
+      "id": "4f83e57e-d876-59e7-baf0-007e2fb624c9",
+      "text": "Cá mè một lứa",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "cham-biem"
+      ],
+      "keywords": [
+        "cá",
+        "mè",
+        "một",
+        "lứa"
+      ],
+      "meaning": "Chê những kẻ cùng một giuộc, tư cách ngang nhau, thường là cùng xấu như nhau.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Ca dao tục ngữ Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "ca me mot lua"
+    },
+    {
+      "id": "a5514a8b-0117-5638-9421-4e356dc8f050",
+      "text": "Rồng đến nhà tôm",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "ung-xu"
+      ],
+      "keywords": [
+        "rồng",
+        "đến",
+        "nhà",
+        "tôm"
+      ],
+      "meaning": "Lời nói khiêm nhường khi có người địa vị cao hay khách quý ghé thăm nhà mình đơn sơ.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Ca dao tục ngữ Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "rong den nha tom"
+    },
+    {
+      "id": "586e738b-28c2-51f3-8a40-fdbbcfc33c6e",
+      "text": "Nghèo rớt mồng tơi",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "triet-ly-cuoc-song"
+      ],
+      "keywords": [
+        "nghèo",
+        "rớt",
+        "mồng",
+        "tơi"
+      ],
+      "meaning": "Chỉ cảnh nghèo xơ xác, túng thiếu cùng cực, đến mức chẳng có gì đáng giá.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Ca dao tục ngữ Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "ngheo rot mong toi"
+    },
+    {
+      "id": "065668d0-5346-5f65-81f9-d8cc399c779e",
+      "text": "Bụt chùa nhà không thiêng",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "ung-xu",
+        "triet-ly-cuoc-song"
+      ],
+      "keywords": [
+        "bụt",
+        "chùa",
+        "nhà",
+        "không",
+        "thiêng"
+      ],
+      "meaning": "Người hay của quen thuộc ở gần thường bị xem nhẹ, trong khi cái xa lạ ở nơi khác lại được tin trọng hơn.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Ca dao tục ngữ Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "but chua nha khong thieng"
+    },
+    {
+      "id": "32042602-a7ee-5e91-ad8a-b04d0616c640",
+      "text": "Con dại cái mang",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "gia-dinh"
+      ],
+      "keywords": [
+        "con",
+        "dại",
+        "cái",
+        "mang"
+      ],
+      "meaning": "Con cái còn non dại gây ra lỗi lầm thì cha mẹ phải gánh chịu; nhắc cha mẹ quan tâm dạy dỗ con từ nhỏ.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Ca dao tục ngữ Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "con dai cai mang"
+    },
+    {
+      "id": "812e2a71-9b3c-5cdd-966e-737182150702",
+      "text": "Muối ba năm muối đang còn mặn\nGừng chín tháng gừng hãy còn cay\nĐôi ta nghĩa nặng tình dày\nCó xa nhau đi nữa cũng ba vạn sáu ngàn ngày mới xa",
+      "type": "ca-dao",
+      "poeticForm": "tu-do",
+      "categories": [
+        "tinh-yeu",
+        "gia-dinh"
+      ],
+      "keywords": [
+        "muối",
+        "ba",
+        "năm",
+        "đang",
+        "còn"
+      ],
+      "meaning": "Lời thề thủy chung của vợ chồng: như muối mặn gừng cay bền lâu, tình nghĩa đôi ta sâu nặng, dù xa cách cũng phải trọn trăm năm (ba vạn sáu ngàn ngày) mới thôi.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Ca dao dân gian Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "muoi ba nam muoi dang con man gung chin thang gung hay con cay doi ta nghia nang tinh day co xa nhau di nua cung ba van sau ngan ngay moi xa"
+    },
+    {
+      "id": "bc6f26d2-b814-54b5-a878-95b94e8c0bc8",
+      "text": "Uốn câu cho vừa miệng cá",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "ung-xu",
+        "cham-biem"
+      ],
+      "keywords": [
+        "uốn",
+        "câu",
+        "cho",
+        "vừa",
+        "miệng"
+      ],
+      "meaning": "Uốn mình chiều theo ý người khác cốt để đạt được mục đích; thường dùng để chê thói xu nịnh, chiều lòng cầu lợi.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": false,
+      "region": "toan-quoc",
+      "source": "Ca dao tục ngữ Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "uon cau cho vua mieng ca"
+    },
+    {
+      "id": "ac320caf-4e8f-52a2-a07f-b4afe4e17860",
+      "text": "Ăn như rồng cuốn, nói như rồng leo, làm như mèo mửa",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "cham-biem",
+        "lao-dong"
+      ],
+      "keywords": [
+        "ăn",
+        "như",
+        "rồng",
+        "cuốn",
+        "nói"
+      ],
+      "meaning": "Chê kẻ ăn thì khỏe, nói thì khoác lác giỏi giang nhưng làm việc lại kém cỏi, cẩu thả.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Ca dao tục ngữ Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "an nhu rong cuon noi nhu rong leo lam nhu meo mua"
+    },
+    {
+      "id": "0ca56b5b-5ccc-5a0d-9733-650e80a8629f",
+      "text": "Nước chảy chỗ trũng",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "triet-ly-cuoc-song",
+        "cham-biem"
+      ],
+      "keywords": [
+        "nước",
+        "chảy",
+        "chỗ",
+        "trũng"
+      ],
+      "meaning": "Của cải, lợi lộc thường dồn về nơi vốn đã có nhiều, như nước luôn chảy về chỗ trũng; nhận xét về sự phân chia không đều trong đời.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": false,
+      "region": "toan-quoc",
+      "source": "Ca dao tục ngữ Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "nuoc chay cho trung"
+    },
+    {
+      "id": "8ad43b44-199c-5ac8-9f76-34216b95fbdb",
+      "text": "Giàu nứt đố đổ vách",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "cham-biem"
+      ],
+      "keywords": [
+        "giàu",
+        "nứt",
+        "đố",
+        "đổ",
+        "vách"
+      ],
+      "meaning": "Tả sự giàu có cực độ, của cải nhiều đến mức như làm nứt cả đố, đổ cả vách nhà.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Ca dao tục ngữ Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "giau nut do do vach"
+    },
+    {
+      "id": "d54f49f3-a53d-54bd-92b3-dbef2c24c89a",
+      "text": "Ăn cơm chúa, múa tối ngày",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "cham-biem",
+        "lao-dong"
+      ],
+      "keywords": [
+        "ăn",
+        "cơm",
+        "chúa",
+        "múa",
+        "tối"
+      ],
+      "meaning": "Chê kẻ được nuôi ăn đầy đủ mà chỉ biết chơi bời, lười nhác, không chịu làm việc gì có ích.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Ca dao tục ngữ Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "an com chua mua toi ngay"
+    },
+    {
+      "id": "7a341503-9985-53f8-9c1b-1da7d396f06f",
+      "text": "Ăn miếng trả miếng",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "ung-xu"
+      ],
+      "keywords": [
+        "ăn",
+        "miếng",
+        "trả"
+      ],
+      "meaning": "Đối xử lại đúng như cách người khác đã đối xử với mình, thường là trả đũa sòng phẳng, không nhân nhượng.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Ca dao tục ngữ Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "an mieng tra mieng"
+    },
+    {
+      "id": "b6e322c8-333c-5793-8c8e-05b6f38c346c",
+      "text": "Ăn bớt bát, nói bớt lời",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "ung-xu",
+        "dao-ly"
+      ],
+      "keywords": [
+        "ăn",
+        "bớt",
+        "bát",
+        "nói",
+        "lời"
+      ],
+      "meaning": "Khuyên sống nhường nhịn, giữ hòa khí: ăn uống biết nhường người, lời nói biết tiết chế để tránh va chạm.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": false,
+      "region": "toan-quoc",
+      "source": "Ca dao tục ngữ Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "an bot bat noi bot loi"
+    },
+    {
+      "id": "a0f30de8-ea48-5bd8-beca-2a3ebad09af5",
+      "text": "Ăn nhạt mới biết thương mèo",
+      "type": "tuc-ngu",
+      "poeticForm": null,
+      "categories": [
+        "triet-ly-cuoc-song",
+        "ung-xu"
+      ],
+      "keywords": [
+        "ăn",
+        "nhạt",
+        "mới",
+        "biết",
+        "thương"
+      ],
+      "meaning": "Phải trải qua cảnh thiếu thốn, khó khăn mới thấu hiểu và cảm thông với người đang chịu cảnh ấy.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Ca dao tục ngữ Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "an nhat moi biet thuong meo"
+    },
+    {
+      "id": "7efdee7a-fddb-55cc-8e0e-17d42f637939",
+      "text": "Ăn không nói có",
+      "type": "thanh-ngu",
+      "poeticForm": null,
+      "categories": [
+        "cham-biem",
+        "dao-ly"
+      ],
+      "keywords": [
+        "ăn",
+        "không",
+        "nói",
+        "có"
+      ],
+      "meaning": "Bịa đặt chuyện không có thật để vu khống, đổ tội cho người khác.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Ca dao tục ngữ Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "an khong noi co"
+    },
+    {
+      "id": "6ac6c1b6-ea7d-5544-8e48-bb06059a719b",
+      "text": "Làm trai quyết chí tu thân\nCông danh chớ vội, nợ nần chớ lo",
+      "type": "ca-dao",
+      "poeticForm": "luc-bat",
+      "categories": [
+        "dao-ly",
+        "hoc-tap"
+      ],
+      "keywords": [
+        "làm",
+        "trai",
+        "quyết",
+        "chí",
+        "tu"
+      ],
+      "meaning": "Khuyên người con trai trước hết phải rèn luyện đạo đức, bồi dưỡng bản thân; công danh rồi sẽ đến, không nên nóng vội hay lo lắng chuyện vật chất.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": false,
+      "region": "toan-quoc",
+      "source": "Ca dao dân gian Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "lam trai quyet chi tu than cong danh cho voi no nan cho lo"
+    },
+    {
+      "id": "48c87e44-6c2b-572e-85fe-8e9cf423876b",
+      "text": "Người ta đi cấy lấy công\nTôi nay đi cấy còn trông nhiều bề\nTrông trời, trông đất, trông mây\nTrông mưa, trông nắng, trông ngày, trông đêm\nTrông cho chân cứng đá mềm\nTrời êm, biển lặng mới yên tấm lòng",
+      "type": "ca-dao",
+      "poeticForm": "luc-bat",
+      "categories": [
+        "kinh-nghiem-nong-nghiep",
+        "lao-dong"
+      ],
+      "keywords": [
+        "người",
+        "ta",
+        "đi",
+        "cấy",
+        "lấy"
+      ],
+      "meaning": "Nỗi vất vả, lo âu của người nông dân cấy ruộng nhà: phụ thuộc trời đất, mưa nắng, ngày đêm trông ngóng, chỉ mong mùa màng thuận lợi mới yên lòng.",
+      "origin": null,
+      "example": null,
+      "glossary": null,
+      "isPopular": true,
+      "region": "toan-quoc",
+      "source": "Ca dao dân gian Việt Nam",
+      "sourceURL": null,
+      "license": "Public Domain",
+      "dailyEligible": true,
+      "variantGroupId": null,
+      "normalizedText": "nguoi ta di cay lay cong toi nay di cay con trong nhieu be trong troi trong dat trong may trong mua trong nang trong ngay trong dem trong cho chan cung da mem troi em bien lang moi yen tam long"
     }
   ]
 }

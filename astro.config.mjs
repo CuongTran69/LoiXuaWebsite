@@ -10,7 +10,8 @@ export default defineConfig({
   integrations: [
     react(),
     sitemap({
-      filter: (page) => !page.includes('/404'),
+      // Install links and short saying links are redirects, not content.
+      filter: (page) => !page.includes('/404') && !page.includes('/tai-app') && !/\/s\//.test(page),
     }),
   ],
   vite: {

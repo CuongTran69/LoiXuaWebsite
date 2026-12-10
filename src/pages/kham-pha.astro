@@ -1,4 +1,5 @@
 ---
+import datasetMeta from '@/data/dataset_meta.json';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { categories, getSayingsByCategory, getSayingsByType, sayings } from '@/data/catalog';
 import { TYPE_LABELS, type SayingType } from '@/core/types';
@@ -8,7 +9,7 @@ const types: SayingType[] = ['ca-dao', 'tuc-ngu', 'thanh-ngu'];
 
 <BaseLayout
   title="Kho tàng Ca dao, Tục ngữ & Thành ngữ | Lời Xưa"
-  description="Duyệt kho 949+ câu ca dao, tục ngữ, thành ngữ Việt Nam theo 15 chủ đề đời sống: Tình yêu, Gia đình, Đạo lý, Học tập, Thời tiết, Quê hương."
+  description={`Duyệt kho ${datasetMeta.countLabel} câu ca dao, tục ngữ, thành ngữ Việt Nam theo 15 chủ đề đời sống: Tình yêu, Gia đình, Đạo lý, Học tập, Thời tiết, Quê hương.`}
   canonicalPath="/kham-pha"
 >
   <div class="space-y-10">

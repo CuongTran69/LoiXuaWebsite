@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["QWP9AN675X.com.cuongtran.CaDaoViet"],
+        "components": [
+          { "/": "/s/*", "comment": "Link chia sẻ một câu: mở thẳng câu đó trong app" }
+        ]
+      }
+    ]
+  }
+}

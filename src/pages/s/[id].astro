@@ -1,0 +1,41 @@
+---
+/**
+ * Short, stable link for one saying: /s/<id>.
+ * The apps share this form because they only know ids, not the web slugs. With the app installed, iOS and
+ * Android open the saying in the app (see /.well-known); everywhere else this page forwards to /cau/<slug>.
+ * Old ids from id_aliases.json keep working.
+ */
+import { idAliases, idToSlug, sayings } from '@/data/catalog';
+
+export function getStaticPaths() {
+  const paths = sayings.map((s) => ({ params: { id: s.id }, props: { slug: idToSlug[s.id] } }));
+  for (const [oldId, newId] of Object.entries(idAliases)) {
+    if (newId && idToSlug[newId] && !idToSlug[oldId]) {
+      paths.push({ params: { id: oldId }, props: { slug: idToSlug[newId] } });
+    }
+  }
+  return paths;
+}
+
+const { slug } = Astro.props as { slug: string };
+const target = `/cau/${slug}`;
+const canonical = new URL(target, 'https://loixua.tmkstudio.io.vn').toString();
+---
+
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Lời Xưa</title>
+    <link rel="canonical" href={canonical} />
+    <meta http-equiv="refresh" content={`0; url=${target}`} />
+    <script is:inline define:vars={{ target }}>
+      location.replace(target + location.search);
+    </script>
+  </head>
+  <body>
+    <p><a href={target}>Mở câu này trên Lời Xưa</a></p>
+  </body>
+</html>

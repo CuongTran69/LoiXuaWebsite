@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import datasetMeta from '@/data/dataset_meta.json';
 import {
   ArrowRight,
   BookOpen,
@@ -59,13 +60,18 @@ export default function TodayDashboard({ initialSayings, initialToday, initialCa
   const [copied, setCopied] = useState(false);
   const [quickQuery, setQuickQuery] = useState('');
 
-  const now = new Date();
-  const lunar = convertDateToLunar(now);
-  const theme = getDailyTheme(now);
-  const dayNum = now.getDate();
-  const monthYearLabel = now.toLocaleDateString('vi-VN', { weekday: 'long', month: 'long', year: 'numeric' });
+  // The page is prerendered at build time, so anything that depends on today's date is only computed after
+  // mount. Rendering it on the server too would show the build day and break hydration (React #418).
+  const [now, setNow] = useState<Date | null>(null);
+  const lunar = now ? convertDateToLunar(now) : null;
+  const theme = now ? getDailyTheme(now) : null;
+  const dayNum = now ? now.getDate() : null;
+  const monthYearLabel = now
+    ? now.toLocaleDateString('vi-VN', { weekday: 'long', month: 'long', year: 'numeric' })
+    : null;
 
   useEffect(() => {
+    setNow(new Date());
     loadClientBundle()
       .then((bundle) => {
         setSayings(bundle.sayings);
@@ -135,12 +141,8 @@ export default function TodayDashboard({ initialSayings, initialToday, initialCa
     window.location.href = q ? `/tim-kiem?q=${encodeURIComponent(q)}` : '/tim-kiem';
   };
 
-  const recommended = shuffledWindow(
-    sayings.filter((s) => s.id !== todaySaying.id && (s.meaning?.length ?? 0) > 0),
-    6,
-    now,
-    (s) => s.id
-  );
+  const recommendedPool = sayings.filter((s) => s.id !== todaySaying.id && (s.meaning?.length ?? 0) > 0);
+  const recommended = now ? shuffledWindow(recommendedPool, 6, now, (s) => s.id) : recommendedPool.slice(0, 6);
 
   const lines = splitPoemLines(activeSaying.text);
   const completedTasksCount =
@@ -166,7 +168,7 @@ export default function TodayDashboard({ initialSayings, initialToday, initialCa
                 {TYPE_LABELS[activeSaying.type]}
               </span>
               <span className="text-xs font-medium" style={{ color: 'var(--cdv-text-secondary)' }}>
-                {isFlipped ? 'Ngẫu nhiên từ kho tàng' : theme.title}
+                {isFlipped ? 'Ngẫu nhiên từ kho tàng' : (theme?.title ?? 'Câu hôm nay')}
               </span>
             </div>
 
@@ -278,22 +280,23 @@ export default function TodayDashboard({ initialSayings, initialToday, initialCa
                 <Calendar size={14} aria-hidden="true" />
                 <span>Lịch hôm nay</span>
               </span>
-              <span className="font-semibold">{lunar.shortDisplay}</span>
+              <span className="font-semibold">{lunar?.shortDisplay ?? '\u00a0'}</span>
             </div>
 
             <div className="flex items-baseline gap-4">
               <span className="text-5xl font-bold tabular-nums leading-none" style={{ fontFamily: 'var(--cdv-poem-font)', color: 'var(--cdv-cinnabar-text)' }}>
-                {String(dayNum).padStart(2, '0')}
+                {dayNum === null ? '--' : String(dayNum).padStart(2, '0')}
               </span>
               <div className="min-w-0">
-                <p className="text-sm font-semibold m-0 capitalize">{monthYearLabel}</p>
+                <p className="text-sm font-semibold m-0 capitalize">{monthYearLabel ?? '\u00a0'}</p>
                 <p className="text-xs m-0 mt-0.5" style={{ color: 'var(--cdv-text-secondary)' }}>
-                  {lunar.fullDisplay}
+                  {lunar?.fullDisplay ?? '\u00a0'}
                 </p>
               </div>
             </div>
 
-            <div className="pt-3 border-t flex flex-wrap gap-1.5 text-[11px]" style={{ borderColor: 'var(--cdv-border)', color: 'var(--cdv-text-secondary)' }}>
+            <div className="pt-3 border-t flex flex-wrap gap-1.5 text-[11px] min-h-[1.75rem]" style={{ borderColor: 'var(--cdv-border)', color: 'var(--cdv-text-secondary)' }}>
+              {lunar && (<>
               <span className="px-2 py-0.5 rounded-md border" style={{ borderColor: 'var(--cdv-border)', backgroundColor: 'var(--cdv-elevated)' }}>
                 Ngày {lunar.dayCanChi}
               </span>
@@ -305,6 +308,7 @@ export default function TodayDashboard({ initialSayings, initialToday, initialCa
                   {lunar.specialOccasionLabel}
                 </span>
               )}
+              </>)}
             </div>
           </div>
 
@@ -450,7 +454,7 @@ export default function TodayDashboard({ initialSayings, initialToday, initialCa
       <section className="cdv-surface p-5 sm:p-6 space-y-4">
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
           <div>
-            <h2 className="text-lg font-bold m-0">Tra cứu kho tàng 949 câu dân gian</h2>
+            <h2 className="text-lg font-bold m-0">Tra cứu kho tàng {datasetMeta.countLabel} câu dân gian</h2>
             <p className="text-xs m-0 mt-0.5" style={{ color: 'var(--cdv-text-secondary)' }}>
               Tìm kiếm không dấu, viết liền, gõ sai chính tả hoặc duyệt theo 15 chủ đề đời sống.
             </p>

@@ -164,6 +164,20 @@ const appBundle = {
 };
 fs.writeFileSync(path.join(OUT_PUBLIC_DATA, 'app-bundle.json'), JSON.stringify(appBundle));
 
+// Small build-time summary that pages and client components can import without pulling in the whole dataset.
+fs.writeFileSync(
+  path.join(OUT_DATA, 'dataset_meta.json'),
+  JSON.stringify(
+    {
+      datasetVersion: sayingsData.datasetVersion,
+      count: clientSayings.length,
+      countLabel: clientSayings.length.toLocaleString('vi-VN'),
+    },
+    null,
+    2
+  ) + '\n'
+);
+
 // 5. Copy icons
 const appIcon = path.join(IOS_ROOT, 'CaDaoViet/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png');
 const tabLogo = path.join(IOS_ROOT, 'CaDaoViet/Resources/Assets.xcassets/AppLogo.imageset/logo@3x.png');

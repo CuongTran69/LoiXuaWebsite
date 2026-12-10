@@ -1,4 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
+import datasetMeta from '@/data/dataset_meta.json';
 import { Award, BookMarked, BookOpen, Compass, Flame, Hammer, Heart, MessageSquareQuote, Shield, Sparkles, Stamp } from 'lucide-react';
 import { evaluateAlbums, evaluateSeals } from '@/core/notebook';
 import type { Saying } from '@/core/types';
@@ -45,7 +46,7 @@ export default function NotebookApp() {
             Sổ tay &amp; Con dấu tri thức
           </h1>
           <p className="text-sm m-0 tabular-nums" style={{ color: 'var(--cdv-text-secondary)' }}>
-            Đã khám phá <strong>{discoveredSet.size}</strong>/{sayings.length || 949} câu trong kho tàng Lời Xưa.
+            Đã khám phá <strong>{discoveredSet.size}</strong>/{sayings.length || datasetMeta.count} câu trong kho tàng Lời Xưa.
           </p>
         </div>
 

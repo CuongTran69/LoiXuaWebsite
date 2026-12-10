@@ -1,4 +1,5 @@
 ---
+import datasetMeta from '@/data/dataset_meta.json';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import TodayDashboard from '@/components/TodayDashboard';
 import AppBanner from '@/components/AppBanner.astro';
@@ -15,7 +16,7 @@ const webAppSchema = {
   url: 'https://loixua.tmkstudio.io.vn',
   applicationCategory: 'EducationApplication',
   inLanguage: 'vi',
-  description: 'Kho tàng 949+ câu ca dao, tục ngữ, thành ngữ Việt Nam có giải nghĩa, giọng đọc studio, gieo quẻ, đố vui và đấu nối vế.',
+  description: `Kho tàng ${datasetMeta.countLabel} câu ca dao, tục ngữ, thành ngữ Việt Nam có giải nghĩa, giọng đọc studio, gieo quẻ, đố vui và đấu nối vế.`,
   offers: {
     '@type': 'Offer',
     price: '0',
@@ -26,7 +27,7 @@ const webAppSchema = {
 
 <BaseLayout
   title="Lời Xưa — Ca dao, Tục ngữ & Thành ngữ Việt Nam"
-  description="Đọc câu ca dao hôm nay theo lịch Âm–Dương, tra cứu 949+ ca dao, tục ngữ, thành ngữ có giải nghĩa, nghe giọng đọc studio, gieo quẻ và đấu nối vế."
+  description={`Đọc câu ca dao hôm nay theo lịch Âm–Dương, tra cứu ${datasetMeta.countLabel} câu ca dao, tục ngữ, thành ngữ có giải nghĩa, nghe giọng đọc studio, gieo quẻ và đấu nối vế.`}
   canonicalPath="/"
   jsonLd={webAppSchema}
 >

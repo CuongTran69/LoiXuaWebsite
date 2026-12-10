@@ -1,4 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
+import datasetMeta from '@/data/dataset_meta.json';
 import { Search, Shuffle } from 'lucide-react';
 import { pickTodaySaying } from '@/core/daily-picker';
 import { SayingSearchEngine } from '@/core/search-engine';
@@ -51,7 +52,7 @@ export default function CardStudioPage({ initialSaying }: { initialSaying: Sayin
             Studio Thiệp Lời Xưa
           </h1>
           <p className="text-sm m-0" style={{ color: 'var(--cdv-text-secondary)' }}>
-            Chọn bất kỳ câu nào trong 949 câu để xuất ảnh PNG độ phân giải cao (9:16, 4:5, 1:1, 16:9).
+            Chọn bất kỳ câu nào trong {datasetMeta.countLabel} câu để xuất ảnh PNG độ phân giải cao (9:16, 4:5, 1:1, 16:9).
           </p>
         </div>
 

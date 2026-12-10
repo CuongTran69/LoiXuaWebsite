@@ -1,4 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
+import datasetMeta from '@/data/dataset_meta.json';
 import { ArrowRight, Search, Square, Trash2, Volume2, X } from 'lucide-react';
 import { SayingSearchEngine, type SearchScope } from '@/core/search-engine';
 import { searchNormalized } from '@/core/vietnamese';
@@ -114,7 +115,7 @@ export default function SearchApp() {
     <div className="space-y-6">
       <header className="space-y-1.5 border-b pb-5" style={{ borderColor: 'var(--cdv-border)' }}>
         <h1 className="text-2xl sm:text-3xl font-bold m-0" style={{ fontFamily: 'var(--cdv-poem-font)' }}>
-          Tìm kiếm trong kho tàng 949 câu
+          Tìm kiếm trong kho tàng {datasetMeta.countLabel} câu
         </h1>
         <p className="text-sm m-0" style={{ color: 'var(--cdv-text-secondary)' }}>
           Hỗ trợ gõ không dấu (<code>cong cha nui thai son</code>), viết dính liền, sai chính tả nhẹ và tìm theo nghĩa.
